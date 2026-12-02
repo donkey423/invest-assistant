@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T06:24+08:00",
+ "generated_at": "2026-12-02T08:44+08:00",
  "market": {
   "taiex": {
    "symbol": "^TWII",
@@ -675,18 +675,17 @@
    {
     "symbol": "^N225",
     "name": "日經 225",
-    "as_of": "2026-12-01",
-    "last": 60353.83,
-    "change": 283.08,
-    "change_pct": 0.47,
-    "chg_5d": 2.91,
-    "chg_1m": -6.66,
-    "chg_1y": 19.93,
+    "as_of": "2026-12-02",
+    "last": 61510.73,
+    "change": 1156.9,
+    "change_pct": 1.92,
+    "chg_5d": 7.89,
+    "chg_1m": -2.81,
+    "chg_1y": 26.3,
     "high_52w": 72366.34,
     "low_52w": 48537.7,
-    "range_pos": 0.496,
+    "range_pos": 0.544,
     "spark": [
-     66215.34,
      64325.64,
      64214.48,
      65020.94,
@@ -745,24 +744,24 @@
      57499.16,
      58711.11,
      60070.75,
-     60353.83
+     60353.83,
+     61510.73
     ]
    },
    {
     "symbol": "^KS11",
     "name": "韓國 KOSPI",
-    "as_of": "2026-12-01",
-    "last": 5310.67,
-    "change": 89.5,
-    "change_pct": 1.71,
-    "chg_5d": 6.09,
-    "chg_1m": -9.36,
-    "chg_1y": 32.61,
+    "as_of": "2026-12-02",
+    "last": 5398.8,
+    "change": 88.13,
+    "change_pct": 1.66,
+    "chg_5d": 14.93,
+    "chg_1m": -4.43,
+    "chg_1y": 40.11,
     "high_52w": 9114.55,
     "low_52w": 3846.06,
-    "range_pos": 0.278,
+    "range_pos": 0.295,
     "spark": [
-     6579.48,
      6687.21,
      6995.39,
      6954.52,
@@ -821,7 +820,8 @@
      4711.21,
      4915.68,
      5221.17,
-     5310.67
+     5310.67,
+     5398.8
     ]
    },
    {
@@ -980,15 +980,15 @@
     "symbol": "^GDAXI",
     "name": "德國 DAX",
     "as_of": "2026-12-01",
-    "last": 25558.8,
-    "change": 185.12,
-    "change_pct": 0.73,
-    "chg_5d": 2.16,
-    "chg_1m": -1.63,
-    "chg_1y": 7.87,
+    "last": 25579.41,
+    "change": 205.73,
+    "change_pct": 0.81,
+    "chg_5d": 2.24,
+    "chg_1m": -1.55,
+    "chg_1y": 7.96,
     "high_52w": 26771.88,
     "low_52w": 22300.75,
-    "range_pos": 0.729,
+    "range_pos": 0.733,
     "spark": [
      25576.45,
      25361.15,
@@ -1049,22 +1049,22 @@
      25215.52,
      25441.24,
      25373.68,
-     25558.8
+     25579.41
     ]
    },
    {
     "symbol": "^FTSE",
     "name": "英國富時",
     "as_of": "2026-12-01",
-    "last": 10785.39,
-    "change": 90.19,
-    "change_pct": 0.84,
-    "chg_5d": 3.04,
-    "chg_1m": 0.22,
-    "chg_1y": 11.28,
+    "last": 10794.66,
+    "change": 99.46,
+    "change_pct": 0.93,
+    "chg_5d": 3.13,
+    "chg_1m": 0.31,
+    "chg_1y": 11.38,
     "high_52w": 10910.6,
     "low_52w": 9642.0,
-    "range_pos": 0.901,
+    "range_pos": 0.909,
     "spark": [
      10670.1,
      10608.9,
@@ -1125,7 +1125,7 @@
      10609.3,
      10698.8,
      10695.2,
-     10785.39
+     10794.66
     ]
    },
    {
@@ -2053,13 +2053,13 @@
     "name": "美元指數",
     "kind": "dxy",
     "as_of": "2026-12-01",
-    "last": 104.72,
-    "change": 0.33,
+    "last": 104.73,
+    "change": 0.34,
     "change_pct": 0.32,
-    "chg_5d": 0.38,
-    "chg_1m": 2.79,
-    "chg_1y": 5.34,
-    "high_52w": 104.72,
+    "chg_5d": 0.39,
+    "chg_1m": 2.8,
+    "chg_1y": 5.35,
+    "high_52w": 104.73,
     "low_52w": 96.22,
     "range_pos": 1.0,
     "spark": [
@@ -2122,26 +2122,25 @@
      103.67,
      104.01,
      104.39,
-     104.72
+     104.73
     ],
-    "note": "近一個月 +2.79%，美元走強，資金偏向美國"
+    "note": "近一個月 +2.80%，美元走強，資金偏向美國"
    },
    {
     "symbol": "TWD=X",
     "name": "美元兌台幣",
     "kind": "twd",
-    "as_of": "2026-12-01",
-    "last": 32.92,
-    "change": -0.06,
-    "change_pct": -0.19,
-    "chg_5d": 0.23,
+    "as_of": "2026-12-02",
+    "last": 32.9,
+    "change": 0.03,
+    "change_pct": 0.08,
+    "chg_5d": -0.06,
     "chg_1m": 0.97,
-    "chg_1y": 5.94,
+    "chg_1y": 5.52,
     "high_52w": 33.19,
-    "low_52w": 31.08,
-    "range_pos": 0.875,
+    "low_52w": 31.11,
+    "range_pos": 0.861,
     "spark": [
-     31.5,
      31.46,
      31.64,
      31.68,
@@ -2200,9 +2199,10 @@
      33.19,
      32.92,
      32.99,
-     32.92
+     32.87,
+     32.9
     ],
-    "note": "台幣今天升值；近一個月變化不大"
+    "note": "台幣今天貶值；近一個月變化不大"
    },
    {
     "symbol": "^SOX",
@@ -2287,15 +2287,15 @@
     "name": "黃金",
     "kind": "gold",
     "as_of": "2026-12-01",
-    "last": 3632.0,
-    "change": -33.8,
-    "change_pct": -0.92,
-    "chg_5d": -0.53,
-    "chg_1m": -6.85,
-    "chg_1y": -15.04,
+    "last": 3620.0,
+    "change": -45.8,
+    "change_pct": -1.25,
+    "chg_5d": -0.86,
+    "chg_1m": -7.15,
+    "chg_1y": -15.32,
     "high_52w": 5318.4,
     "low_52w": 3515.4,
-    "range_pos": 0.065,
+    "range_pos": 0.058,
     "spark": [
      4439.0,
      4460.7,
@@ -2356,24 +2356,24 @@
      3535.8,
      3639.6,
      3665.8,
-     3632.0
+     3620.0
     ],
-    "note": "近一個月 -6.85%，避險需求的溫度計"
+    "note": "近一個月 -7.15%，避險需求的溫度計"
    },
    {
     "symbol": "CL=F",
     "name": "原油 WTI",
     "kind": "oil",
     "as_of": "2026-12-01",
-    "last": 86.33,
-    "change": 3.93,
-    "change_pct": 4.77,
-    "chg_5d": 7.68,
-    "chg_1m": -17.09,
-    "chg_1y": 45.53,
+    "last": 86.14,
+    "change": 3.74,
+    "change_pct": 4.54,
+    "chg_5d": 7.45,
+    "chg_1m": -17.27,
+    "chg_1y": 45.21,
     "high_52w": 112.95,
     "low_52w": 55.27,
-    "range_pos": 0.538,
+    "range_pos": 0.535,
     "spark": [
      93.03,
      96.05,
@@ -2434,26 +2434,25 @@
      83.68,
      83.08,
      82.4,
-     86.33
+     86.14
     ],
-    "note": "近一個月 -17.09%，影響通膨與塑化、航運股"
+    "note": "近一個月 -17.27%，影響通膨與塑化、航運股"
    },
    {
     "symbol": "BTC-USD",
     "name": "比特幣",
     "kind": "btc",
-    "as_of": "2026-12-01",
-    "last": 60167.67,
-    "change": 632.01,
-    "change_pct": 1.06,
-    "chg_5d": -0.54,
-    "chg_1m": -18.38,
-    "chg_1y": -15.63,
+    "as_of": "2026-12-02",
+    "last": 59689.15,
+    "change": -906.33,
+    "change_pct": -1.5,
+    "chg_5d": -0.3,
+    "chg_1m": -19.3,
+    "chg_1y": -13.23,
     "high_52w": 86602.91,
     "low_52w": 58558.86,
-    "range_pos": 0.057,
+    "range_pos": 0.04,
     "spark": [
-     84763.58,
      86480.3,
      85786.59,
      85557.56,
@@ -2512,9 +2511,10 @@
      59321.42,
      59959.48,
      59535.66,
-     60167.67
+     60595.48,
+     59689.15
     ],
-    "note": "近一個月 -18.38%，市場風險胃納的指標"
+    "note": "近一個月 -19.30%，市場風險胃納的指標"
    }
   ],
   "chips": {
@@ -2644,9 +2644,9 @@
     }
    ],
    "futures": {
-    "date": "2026-11-30",
-    "foreign_oi": -109983,
-    "change": -2480
+    "date": "2026-12-01",
+    "foreign_oi": -110584,
+    "change": -601
    },
    "futures_history": [
     {
@@ -2716,13 +2716,17 @@
     {
      "date": "2026-11-30",
      "foreign_oi": -109983
+    },
+    {
+     "date": "2026-12-01",
+     "foreign_oi": -110584
     }
    ],
    "foreign_streak": 2,
    "notes": [
     "外資買超 17.6 億，連 2 天買超；投信買超 245.8 億",
     "融資餘額 4,340 億，比前一天增加 29.9 億",
-    "外資台指期淨空單 11.00 萬口，比前一天偏空 2,480 口"
+    "外資台指期淨空單 11.06 萬口，比前一天偏空 601 口"
    ]
   }
  },
@@ -2732,73 +2736,73 @@
   "points": [
    {
     "tag": "市場",
-    "title": "〈美股盤後〉AI交易熱再起 標普、那指12月開紅盤 輝達等晶片股續反彈 - 鉅亨網",
-    "summary": "Google 新聞 美股",
-    "sources": [
-     {
-      "title": "〈美股盤後〉AI交易熱再起 標普、那指12月開紅盤 輝達等晶片股續反彈 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4tMTNBSEtpZGo4QXFOMHVNaTM3QkJUeWlkdUl6d1hKUkEzMjBDdDY4SjF4TFpaUTF3QkU3SXNXUUR5N05sT3pBUks3eG1tYjQ?oc=5",
-      "source": "Google 新聞 美股"
-     }
-    ]
-   },
-   {
-    "tag": "市場",
-    "title": "波斯灣頻傳油輪遇襲 國際油價勁揚",
-    "summary": "（中央社紐約1日綜合外電報導）波斯灣（Persian Gulf）近來頻傳油輪遇襲事件，再度引發市場對於石油供應風險的擔憂，這使國際油價今天大幅攀漲。",
-    "sources": [
-     {
-      "title": "波斯灣頻傳油輪遇襲 國際油價勁揚",
-      "url": "https://www.cna.com.tw/news/afe/202612020011.aspx",
-      "source": "中央社 財經"
-     }
-    ]
-   },
-   {
-    "tag": "市場",
-    "title": "美股若崩盤首選標的曝光 分析師指這檔等權重ETF勝大盤 - Yahoo股市",
+    "title": "2026-12-02 國際焦點經濟數據＆台股最新動態 - 聚財網",
     "summary": "Google 新聞 台股",
     "sources": [
      {
-      "title": "美股若崩盤首選標的曝光 分析師指這檔等權重ETF勝大盤 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOY1ROVXpYZE0zY1EtM0R2N2VLUnpiVktyVjh1SFNScmdpODA4azVXX3Uxb2lyeUlEOVktTkFjZjNIYnBFOVpVRy1tOWpnVFp2TVozOUI4U011T29KNEc4d2s2eUNnVllqczJPa3QwOV8zN25FanZLUk9LMEdfZTJidkU3V1Q2MGJOY1ZNbTNBdnU0eDhGY0NtNmJzeVN4ZVZoX0wyVHZlTEc2bjZFeVFZX0ZYLXhyZGxMbFJ3R0p2WnhGUmdxTXhJbFFZT2NES3lndUw0QjdpdkkxUjJ6QjJTRGdnQzVoa25MUnJYTjViaGpRTlVMSUdMVU1WZ211c1FsUWk1Y01pRTltNHRNdFpaczd6emVsTW5QSWlGMUFvUFVjdXZLY0lucV84QTRtLXEtbjY1Q2Rjbm9scXJGN0JMeUNiLTllU1hUQldQR0tHblNYdEZ0YklZcjBTZ1hyWkRYS3l1V0tyeWVQS3dnQUZaWkRvN20?oc=5",
+      "title": "2026-12-02 國際焦點經濟數據＆台股最新動態 - 聚財網",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBsOXBjVlNvVWQ4Vktfb3JVeFVfUmI0TWcwU0o2aFN5M2tjb2R1SUNPZmI1OGE2aEdFSG43VlVZMFJPMk9FQzdBMkZKSXI?oc=5",
       "source": "Google 新聞 台股"
      }
     ]
    },
    {
     "tag": "市場",
-    "title": "台股大反攻誰賺最多！績效全面超車大盤 這4檔一天狂賺逾7％ - Yahoo新聞",
+    "title": "費半漲4.71% 投顧：台股觀察量能與AI股輪動",
+    "summary": "（中央社記者何秀玲台北2日電）美股科技股回升，費城半導體指數上漲4.71%，輝達漲2.7%、台積電ADR漲3.54%，台指期夜盤上漲743點；輝達執行長黃仁勳赴美國國會接受閉門約談，輝達財務長看好AI需求。投顧表示，台股反彈能否延續，須觀察成交量能否放大、外資是否回補及AI族群輪動。",
+    "sources": [
+     {
+      "title": "費半漲4.71% 投顧：台股觀察量能與AI股輪動",
+      "url": "https://www.cna.com.tw/news/afe/202612020019.aspx",
+      "source": "中央社 財經"
+     }
+    ]
+   },
+   {
+    "tag": "市場",
+    "title": "一代股神殞落！巴菲特享耆壽96歲 生前急捐5兆元財產：真正放心不下的是3名子女-Money錢 - CMoney投資網誌",
     "summary": "Google 新聞 財經",
     "sources": [
      {
-      "title": "台股大反攻誰賺最多！績效全面超車大盤 這4檔一天狂賺逾7％ - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxNcVRIQkxzZElSWFBOdTRic09SOXkzSUcyd2xqMThfTjA2b3BBTEFaMzNVQlQtaU5fYnpid1pXNmhJM0tJcWNiQWFNZjBWY0NyelVQUWMyVzhwMHdITkJidlhsdlVWWmhYbUpFODFFazNmbjV6V3pDWFYtcy1VYk56M1czYTgxeDhsUENhWXJHN05xbE5KSG8zTzRMS1VYc0c3VkVnQmV2M2ZUM0JWcDgyNXJoSDlkTXVaTXhmRHhsRUdOdkF6OXRwYkhDSjdlSW1OdDZZLUtncTN0a0VYcmFxN2RiS25jXzJSWDQtUXkyWU83ZjRocDc5Z3E2TG9TdXJoMjZYcTltdFgyb2RjU21hSnozTV9kVkp1WFlkVEltWTU4aTVNdm1JUXJQQ3pPb1U3M0VJenBmV003cTlnMWU0RjdTajhsbjJ1QUxEblZLN0hpWWNWRWw4VENGTDdrUDR2Vjd6MW5IS0NPeFhnLWc?oc=5",
+      "title": "一代股神殞落！巴菲特享耆壽96歲 生前急捐5兆元財產：真正放心不下的是3名子女-Money錢 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE96TktaNHFOWmQwTjdHbTNCOHBFM1ZDSkJab0tVY1hNckJ3OHBLU1BGUXB6LWlISS1OSXZxdVRvN2ltcEg2d2lDY2t5Tk1EOW9zbDVWX0JmaUM3VGd4SVFocGFPUXUyTC1tbnA5QUcyWkdXMF9fdThtY3B2Nlk?oc=5",
       "source": "Google 新聞 財經"
      }
     ]
    },
    {
     "tag": "市場",
-    "title": "日元創4個月新低！160大關再度失守 為何日本可能還不急著出手？ - TradingView",
+    "title": "明年1月美股將可以週末交易了！Robinhood推7×24交易、每周7天都能買賣 - 鉅亨網",
+    "summary": "Google 新聞 美股",
+    "sources": [
+     {
+      "title": "明年1月美股將可以週末交易了！Robinhood推7×24交易、每周7天都能買賣 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB6c0JZc1NCRU11VVBKQnBEWW5uY2lKQk5TWm1VbVltUEVoZThheXJQUFJrOF9XSWtJSGk3ZFUzWGFZeWhTSllRenItaURnVlk?oc=5",
+      "source": "Google 新聞 美股"
+     }
+    ]
+   },
+   {
+    "tag": "市場",
+    "title": "MoneyDJ新聞 2026-12-02 07:04:25 李彥瑾 發佈 - MoneyDJ",
     "summary": "Google 新聞 Fed",
     "sources": [
      {
-      "title": "日元創4個月新低！160大關再度失守 為何日本可能還不急著出手？ - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBlMXExQ0FCTVVvX0lKRzYyUFN3X0d6OXd2bUxhX1h0UUluNUYtX3Zrc1hhQjRzNFpqcVhzdE5kTGpFUE1SXzJITFZoQU1aeExSQnJBZkNKUWE0UUZreUFfcE5RNU0?oc=5",
+      "title": "MoneyDJ新聞 2026-12-02 07:04:25 李彥瑾 發佈 - MoneyDJ",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOM2hZa01UTDhjbmdpQmtiRDRHS0hKd3FMVl9JWWw2OGhKaEdTQ3g5TDRmVFBLQnJyUFFENEdTanpnbFlRVENvZ1lKaGJXMjh4OG5OQUpHM1lxeTJlRnJHOFdoRzc4N3A0QnRzbU1SeTl3ZkY3YjFseUZjaUJQcWtYQjdYUjl3VFJwVTNXVWNTdnNzYTQ?oc=5",
       "source": "Google 新聞 Fed"
      }
     ]
    },
    {
     "tag": "市場",
-    "title": "美股收盘Neocloud、光模块/高速互联集体大涨，BTCS Inc涨超20% - TradingView",
-    "summary": "Google 新聞 美股",
+    "title": "低軌衛星7檔入列25檔注意股！最狂不是華通、元晶「這檔」成交量暴增10倍、事欣科週轉率飆34% - Yahoo股市",
+    "summary": "Google 新聞 台股",
     "sources": [
      {
-      "title": "美股收盘Neocloud、光模块/高速互联集体大涨，BTCS Inc涨超20% - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE54YXY3amltVUE2RFNjOHF6OF9sOVlqNjlTakFlN2VRRF9EYmc2dVdIUGxfLVBhbFdBY1JacGxydm9QSE1WdjZQcDFNYVozSzlkZE5MaGEyTFduOS16MDNTbmVzUGM5Zw?oc=5",
-      "source": "Google 新聞 美股"
+      "title": "低軌衛星7檔入列25檔注意股！最狂不是華通、元晶「這檔」成交量暴增10倍、事欣科週轉率飆34% - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxOR0R0Y3k3MWZ6MUx1V1gzMnZScjFNRjJnWkZ0U0t3TFhLSlpzcnFXNERNRDJfR2NVX3VaQzBtNjZFajdOSko5bzRFX3k2NjcyZGZSaVlMREhDdUcxZzE5WEg4d1pnY1pGX0pUbzVJaXBrQU5yLWdkekdyMm5LaHRoTmlKLWRBTGk3akF3VEF0S3NzYXpuTWo1N2lpVWZqd0MzVFJrRVZPSUFLM0I4N3c2WW9PQXQ0b3owVUhwNElBWFpHdUVjMENSSF8xWUJwMzVtQVk1dEw1bWUzckNGNUlRX1lab2ZKSVVmOUh0MF9RdzdJeVFiWVhFSXNwbXh2Y09id0hJenB4UlVUSFFXdTdoakVGXzBsSE1PdHppRXMyVnVQM1VuZDA2b2hxRG5SX0dua3pEZ3NvNEdVaDdJT2d3RHNxckhkeTI5U0EtX2hEbU8wNUk3X2NscURHMGNLQU1KcFh2X281RHVVNW50Zm0yYklmWnZ0QnVTTERzemRybHNhXzRkRVd6WEdBWkRyRVNVcGM4VHl4YUVsNXFSSnl5RzlrTzJRN2xNa3Zz?oc=5",
+      "source": "Google 新聞 台股"
      }
     ]
    }
@@ -2806,8 +2810,8 @@
   "model": "免費模式（未使用 AI，由程式整理）"
  },
  "world": {
-  "headline": "今天新聞最多的地區：美國 73 則、台灣 30 則、中國 24 則；美國、歐洲、俄烏出現衝突或關稅等字眼，值得留意。",
-  "ai_headline": "AI 新聞 10 則（晶片 8 則、模型 1 則、應用 1 則），最新：家長起訴谷歌，要求禁止在課堂上使用Gemini人工智能工具 - TradingView",
+  "headline": "今天新聞最多的地區：美國 78 則、台灣 26 則、中國 25 則；美國、歐洲、俄烏出現衝突或關稅等字眼，值得留意。",
+  "ai_headline": "AI 新聞 10 則（晶片 6 則、模型 2 則、應用 2 則），最新：黃仁勳親駁輝達晶片流中國！在國會4大聲明曝光 晶片走私、機密外洩一次回應 - Yahoo股市",
   "by_ai": false,
   "news_count": 200,
   "regions": [
@@ -2818,7 +2822,7 @@
     "lat": 39,
     "label_lon": -98,
     "label_lat": 39,
-    "count": 73,
+    "count": 78,
     "risk": [
      "關稅",
      "攻擊",
@@ -2826,34 +2830,34 @@
     ],
     "news": [
      {
-      "title": "〈美股盤後〉AI交易熱再起 標普、那指12月開紅盤 輝達等晶片股續反彈 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4tMTNBSEtpZGo4QXFOMHVNaTM3QkJUeWlkdUl6d1hKUkEzMjBDdDY4SjF4TFpaUTF3QkU3SXNXUUR5N05sT3pBUks3eG1tYjQ?oc=5",
-      "source": "Google 新聞 美股",
-      "published": "2026-12-01T21:43:31+00:00"
+      "title": "【即時新聞】川普力挺黃仁勳重返輝達(NVDA)，華爾街關注公司治理與國安風險 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNGtMYVlqYW45SERxNFN3SnhGVmxXYVFUeHRUTmxsMnN4STBrbXhiWG1SZDNUOEh4cDRmLXoxYmI0UHJ3ODN5NzJVR1YyS05fcUt5aVN4ZzBDdkpuVXlIaDcyMV9sNDFUcXVUWXN2US01Z1lrOFdzeTNSRkdSdGdnN3ZFTDVzeEh4NktlSHhONXU?oc=5",
+      "source": "Google 新聞 AI 產業",
+      "published": "2026-12-02T00:03:56+00:00"
      },
      {
-      "title": "輝達將川普的人工智慧改名計畫帶上華府舞台 黃仁勳面對國會 - Business Insider Taiwan",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1icVRNcFpFVE51WW94NU9ITF8zTmlabU5qYXV3TDFwdHRLYmRYU24yaDhka1VOX3doWXM4VkRpNDNyeWROVWlRRGg1T3lVWTBIUnVoZGVKNA?oc=5",
-      "source": "Google 新聞 AI",
-      "published": "2026-12-01T21:26:40+00:00"
+      "title": "【即時新聞】輝達(NVDA)黃仁勳否認涉密！川普力挺曝最高持有5500萬美元持股 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOTVjcFZ2TDl4NmRPT1pYRXlMa21zRzVBYnFKWnZlNlI4ZVU1eDlqNFc1UmhIa2FtNXRZS1BHRjdleDVfQUgzVERmdkJfNmRyZFRodTlIRHBQT0lOTVhQeEFVQ0pBSEwySGZsSG1mQ3RLMF9wcGhuZnZEc3Y0Z1drZVRPZ19YNTFhNzM1TzZkemk?oc=5",
+      "source": "Google 新聞 AI 產業",
+      "published": "2026-12-02T00:01:36+00:00"
      },
      {
-      "title": "美股收盘Neocloud、光模块/高速互联集体大涨，BTCS Inc涨超20% - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE54YXY3amltVUE2RFNjOHF6OF9sOVlqNjlTakFlN2VRRF9EYmc2dVdIUGxfLVBhbFdBY1JacGxydm9QSE1WdjZQcDFNYVozSzlkZE5MaGEyTFduOS16MDNTbmVzUGM5Zw?oc=5",
-      "source": "Google 新聞 美股",
-      "published": "2026-12-01T21:01:00+00:00"
+      "title": "AI 霸權時代的公司治理震撼：Nvidia 董事會風暴、OpenAI 佈局保險業，華爾街監管與國安紅線同步收緊 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVkpSTkdob1RxRE9uTG80OTA0Wm0tQm0td2xSanhxRWVkQUJzWklkeUFXY256cWthUzRXVk1GSGRObVJ5TC1rTWdHYUVZSVhoWjNjU0VNOFhucFRYazBnNEpka0dncFd6VVpKZGJyUWUzZFphRmZjcUlfRk9FWV8tMDk1cENINnBNQmJITmZB?oc=5",
+      "source": "Google 新聞 AI 產業",
+      "published": "2026-12-02T00:00:29+00:00"
      },
      {
-      "title": "美股若崩盤首選標的曝光 分析師指這檔等權重ETF勝大盤 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOY1ROVXpYZE0zY1EtM0R2N2VLUnpiVktyVjh1SFNScmdpODA4azVXX3Uxb2lyeUlEOVktTkFjZjNIYnBFOVpVRy1tOWpnVFp2TVozOUI4U011T29KNEc4d2s2eUNnVllqczJPa3QwOV8zN25FanZLUk9LMEdfZTJidkU3V1Q2MGJOY1ZNbTNBdnU0eDhGY0NtNmJzeVN4ZVZoX0wyVHZlTEc2bjZFeVFZX0ZYLXhyZGxMbFJ3R0p2WnhGUmdxTXhJbFFZT2NES3lndUw0QjdpdkkxUjJ6QjJTRGdnQzVoa25MUnJYTjViaGpRTlVMSUdMVU1WZ211c1FsUWk1Y01pRTltNHRNdFpaczd6emVsTW5QSWlGMUFvUFVjdXZLY0lucV84QTRtLXEtbjY1Q2Rjbm9scXJGN0JMeUNiLTllU1hUQldQR0tHblNYdEZ0YklZcjBTZ1hyWkRYS3l1V0tyeWVQS3dnQUZaWkRvN20?oc=5",
+      "title": "費半漲4.71% 投顧：台股觀察量能與AI股輪動",
+      "url": "https://www.cna.com.tw/news/afe/202612020019.aspx",
+      "source": "中央社 財經",
+      "published": "2026-12-01T23:56:03+00:00"
+     },
+     {
+      "title": "費半漲4.71% 投顧：台股觀察量能與AI股輪動| 證券 - 中央社 CNA",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5rOXFTRi0yMXUyZFhObEh1NHUySUpGcFNEVHc5eFdrUEVpVXlRRXpTY3ZzdXFLbDhnbWZ3S1NlNjJ0MGFyTU1WNUlWTXBiNmoySFhZTkN3dVlscDAwNGc?oc=5",
       "source": "Google 新聞 台股",
-      "published": "2026-12-01T20:42:31+00:00"
-     },
-     {
-      "title": "聖誕行情對決Fed升息 美股在今年最後一個月怎麼走？ - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNcENUMVJNckFFN3kyZGtuRS1RMjlxWVdzV1NWVFhDbnNVem92THI2TW5HS2ZWQzhqanc3VnloR0RrTjRBTTgzZFc0Vk5la2VpZkpHU2I4M29VU3o1dWNWRTgxbTlvNGY3WGtxaTBrSG1fRktIaC1hYzlnWVFhQVliS1RUczRNQUZKVnAxT1NReE9oOXUwWUdtX184aGx5Vi1VakZJclFMaVBIMzF2M0tlbzQyXzlZWlVFb3lpaF9FeXltQ2gtOXF0bnVKUUY2dFM0TEpzUWdCdmI5ZTdRSUNMRkt2ajRQVXBEYlc4Zmc1YU1nSFNzMURpZmdZV3d4a2dOVmkwQm13M003emN0YjhDZjFfMkYyN2xBSzBpME41WGRUdkJwUnpIXy1zaVdzMkNOQ1k5X2lFSE03ZXZnbkcxXzVpbHp5bFZXRm1wN3hZd1QwQQ?oc=5",
-      "source": "Google 新聞 美股",
-      "published": "2026-12-01T20:10:03+00:00"
+      "published": "2026-12-01T23:56:00+00:00"
      }
     ]
    },
@@ -2875,13 +2879,19 @@
     "lat": 48,
     "label_lon": 6,
     "label_lat": 48,
-    "count": 11,
+    "count": 12,
     "risk": [
      "攻擊",
      "關稅",
      "停火"
     ],
     "news": [
+     {
+      "title": "福特不堪德國高昂製造成本 關廠轉向中法合作生產",
+      "url": "https://www.cna.com.tw/news/aopl/202612020018.aspx",
+      "source": "中央社 財經",
+      "published": "2026-12-01T23:52:01+00:00"
+     },
      {
       "title": "歐元區通膨放緩、製造業數據亮眼 歐股收盤揚升",
       "url": "https://www.cna.com.tw/news/afe/202612020003.aspx",
@@ -2905,12 +2915,6 @@
       "url": "https://www.cna.com.tw/news/aopl/202612010354.aspx",
       "source": "中央社 財經",
       "published": "2026-12-01T14:42:53+00:00"
-     },
-     {
-      "title": "黃仁勳赴美國會閉門約談 預備聲明：未向黃樂提供敏感資訊",
-      "url": "https://www.cna.com.tw/news/aopl/202612010352.aspx",
-      "source": "中央社 國際",
-      "published": "2026-12-01T14:25:49+00:00"
      }
     ]
    },
@@ -2966,7 +2970,7 @@
     "lat": 28,
     "label_lon": 46,
     "label_lat": 28,
-    "count": 7,
+    "count": 8,
     "risk": [
      "攻擊",
      "戰爭",
@@ -2978,6 +2982,12 @@
       "url": "https://www.cna.com.tw/news/afe/202612020011.aspx",
       "source": "中央社 財經",
       "published": "2026-12-01T21:26:41+00:00"
+     },
+     {
+      "title": "〈能源盤後〉荷姆茲海峽再傳油輪觸雷！伊朗放話不准他國出口 油價狂飆近5% Brent重返94美元 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9XNGs4OGZGd0lwblhEai0xdHlCNV9CaUZBTjBhRkhMVFlNUGZPRVZHR3pSQThIQ1p6NTJlMkpncGpBd2NnblRWMFRCYw?oc=5",
+      "source": "Google 新聞 財經",
+      "published": "2026-12-01T21:22:09+00:00"
      },
      {
       "title": "約旦河西岸教堂遭縱火 以色列屯民噴「宗教戰爭」仇恨塗鴉",
@@ -2996,12 +3006,6 @@
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE10U1VXWS1RZlJlSzdtcXhrSmwxWUNfVGt4STZGNTkxdzBpVEctQ1BtUkFBaXozbkNXWEYxTDlnZ3d1QkRBTE1xd0E3VjBMM3FEUE9v?oc=5",
       "source": "Google 新聞 國際",
       "published": "2026-12-01T09:48:00+00:00"
-     },
-     {
-      "title": "SpaceX否認伊朗用星鏈攻擊美軍 斥華郵報導不實",
-      "url": "https://www.cna.com.tw/news/aopl/202611300077.aspx",
-      "source": "中央社 科技",
-      "published": "2026-11-30T04:18:53+00:00"
      }
     ]
    },
@@ -3023,12 +3027,24 @@
     "lat": 34,
     "label_lon": 103,
     "label_lat": 34,
-    "count": 24,
+    "count": 25,
     "risk": [
-     "攻擊",
-     "關稅"
+     "關稅",
+     "攻擊"
     ],
     "news": [
+     {
+      "title": "黃仁勳親駁輝達晶片流中國！在國會4大聲明曝光 晶片走私、機密外洩一次回應 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxORXpTa0drclhhMzhOMXhhNXd5TXdzMUhtM0xXaTI0dm5FOGw3dF9XRzhQOE4wQlA1TGpkNTVhbm5nZkg5RkJqZnpSbFpXMnRwT2t3VFBqZFFHa2RoODZhRTBqU0wyb1drZ01halQybmJGRnc5SjJWREswT2Jkb3VSVWpZLTB1YkNSQ1A4cTN6LUpFOE0xd0ROODZZQUpGaFE5dU5JMDR1TUJLcEN3eXhjS2c3dEszb1BkSUlMLW5LRldaeXBXMFRJT0VsVm1NSnJYcVpXeGdndjhQbjROb3V6OWwyX3N2M1VsOGpZUVZES0Z3SWlqZVR3dVhreXRmN2NXY1JQN19qRnJuY3c0WF9JZlp4cUdJdzhiODYtTlBWdlFMX2JZZGdpVWJpY2lqUVhRSmJvcGpGOUtNMUJrT1NNcFFFRjBkb0ExZFRuc2FDM25nZjgzYVRLQjBsSHpkd0NPM1hDWHd0dVlxbThaa2dyLUt2WlNiQlRWbno0UENscjNKcjB0ZEhKZHdZMWQwenhKY3FpWXBBQkpuRnJPX0Vza2hQdnFHOHpyV3RlX3Z6dlVzSDRWRGtRbjVmaWl0czhySEZZYk1WUjBwcHdROEpHNmNOMGNuUQ?oc=5",
+      "source": "Google 新聞 AI 產業",
+      "published": "2026-12-02T00:25:33+00:00"
+     },
+     {
+      "title": "福特不堪德國高昂製造成本 關廠轉向中法合作生產",
+      "url": "https://www.cna.com.tw/news/aopl/202612020018.aspx",
+      "source": "中央社 財經",
+      "published": "2026-12-01T23:52:01+00:00"
+     },
      {
       "title": "2026年十大流行語半數與人工智能有關- 內地 - 香港文匯報",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBDQ1k0RFdGSExKZlctSDRGYWdFZ1hWMmtETDI1MHR0Tm5McE5IZFNvRkE1a0o0eTZlSi1hYmNFbDlDYjd2ZGRQZDlvZE5XaHBvX3gzN29sUGl2U2VFcjJEWi1jMm9vTmtVajVFM2tlWEJZb2FlRk8w?oc=5",
@@ -3046,18 +3062,6 @@
       "url": "https://www.cna.com.tw/news/aopl/202612020006.aspx",
       "source": "中央社 國際",
       "published": "2026-12-01T18:47:27+00:00"
-     },
-     {
-      "title": "黃仁勳聲明：輝達遵守美出口管制 不認為黃樂是中國間諜",
-      "url": "https://www.cna.com.tw/news/aopl/202612020002.aspx",
-      "source": "中央社 國際",
-      "published": "2026-12-01T16:02:12+00:00"
-     },
-     {
-      "title": "黃仁勳：沒有向黃樂透露機密 沒有轉運AI晶片給中國 - 自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nZlBhOHJXbV9hcXpsd2ItMVJ5OFNLNnc1WHRkQ09ydDYzVmpiVEtteWR6RDdsVktYeHozSzRSYVJwYzBKR2ZEeUlIeEI3OEZ2Nm50dUp3cm1oX3RkM2Zr0gFkQVVfeXFMTXk1REloVFVFY3gycTQ4dllZaHFiUk5CaDFndVhVeUhzUWd5U25vVjAxYlFtRm1fbzQxREtGV1ROcmR3bEJvTmExaWRHM0J1a0ZrM0ZKM0djV0VLdEx2SnVfT1dUaQ?oc=5",
-      "source": "Google 新聞 AI 產業",
-      "published": "2026-12-01T15:16:48+00:00"
      }
     ]
    },
@@ -3068,7 +3072,7 @@
     "lat": 8,
     "label_lon": 104,
     "label_lat": 8,
-    "count": 10,
+    "count": 7,
     "risk": [
      "關稅"
     ],
@@ -3112,9 +3116,15 @@
     "lat": 37,
     "label_lon": 121,
     "label_lat": 52,
-    "count": 1,
+    "count": 2,
     "risk": [],
     "news": [
+     {
+      "title": "台股4萬2穩了？韓股漲近3％ 日經飆逾千點 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5BNW9tTmVxXzh3bU1nY1B0V2JxeU5aR18zT1NGaHA0c2Zjc0Q2X2ljMG43NWlpZ3hhc3dDQ2FyY2luTVRld1pObkxZU0tSbk0tbXVzZVJHWEY?oc=5",
+      "source": "Google 新聞 台股",
+      "published": "2026-12-02T00:19:10+00:00"
+     },
      {
       "title": "路透：三星已向董事會展示人形機器人 擬1月CES發表",
       "url": "https://www.cna.com.tw/news/ait/202611290153.aspx",
@@ -3130,9 +3140,15 @@
     "lat": 36,
     "label_lon": 157,
     "label_lat": 46,
-    "count": 5,
+    "count": 6,
     "risk": [],
     "news": [
+     {
+      "title": "台股4萬2穩了？韓股漲近3％ 日經飆逾千點 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5BNW9tTmVxXzh3bU1nY1B0V2JxeU5aR18zT1NGaHA0c2Zjc0Q2X2ljMG43NWlpZ3hhc3dDQ2FyY2luTVRld1pObkxZU0tSbk0tbXVzZVJHWEY?oc=5",
+      "source": "Google 新聞 台股",
+      "published": "2026-12-02T00:19:10+00:00"
+     },
      {
       "title": "日元創4個月新低！160大關再度失守 為何日本可能還不急著出手？ - TradingView",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBlMXExQ0FCTVVvX0lKRzYyUFN3X0d6OXd2bUxhX1h0UUluNUYtX3Zrc1hhQjRzNFpqcVhzdE5kTGpFUE1SXzJITFZoQU1aeExSQnJBZkNKUWE0UUZreUFfcE5RNU0?oc=5",
@@ -3156,12 +3172,6 @@
       "url": "https://www.cna.com.tw/news/aopl/202612010316.aspx",
       "source": "中央社 國際",
       "published": "2026-12-01T12:01:25+00:00"
-     },
-     {
-      "title": "中國留學生涉推女大生落軌致死日本網路怒火延燒| 國際 - 中央社 CNA",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aam1IQzh1aVlTdFRvU21HSUJCYkZlUmxQbDdCSmZEQ1I4X3E5Z2ZKSG5zWGVfNW45NE1YdkMzZ1R6MVB3aVhpak1ZamhMQTFiS3dNN3NLcl9kMVRPN0Vv?oc=5",
-      "source": "Google 新聞 國際",
-      "published": "2026-12-01T06:31:00+00:00"
      }
     ]
    },
@@ -3172,113 +3182,113 @@
     "lat": 23.7,
     "label_lon": 146,
     "label_lat": 17,
-    "count": 30,
+    "count": 26,
     "risk": [
      "關稅"
     ],
     "news": [
      {
-      "title": "台股大反攻誰賺最多！績效全面超車大盤 這4檔一天狂賺逾7％ - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxNcVRIQkxzZElSWFBOdTRic09SOXkzSUcyd2xqMThfTjA2b3BBTEFaMzNVQlQtaU5fYnpid1pXNmhJM0tJcWNiQWFNZjBWY0NyelVQUWMyVzhwMHdITkJidlhsdlVWWmhYbUpFODFFazNmbjV6V3pDWFYtcy1VYk56M1czYTgxeDhsUENhWXJHN05xbE5KSG8zTzRMS1VYc0c3VkVnQmV2M2ZUM0JWcDgyNXJoSDlkTXVaTXhmRHhsRUdOdkF6OXRwYkhDSjdlSW1OdDZZLUtncTN0a0VYcmFxN2RiS25jXzJSWDQtUXkyWU83ZjRocDc5Z3E2TG9TdXJoMjZYcTltdFgyb2RjU21hSnozTV9kVkp1WFlkVEltWTU4aTVNdm1JUXJQQ3pPb1U3M0VJenBmV003cTlnMWU0RjdTajhsbjJ1QUxEblZLN0hpWWNWRWw4VENGTDdrUDR2Vjd6MW5IS0NPeFhnLWc?oc=5",
-      "source": "Google 新聞 財經",
-      "published": "2026-12-01T20:25:00+00:00"
-     },
-     {
-      "title": "台股10月重挫沒在怕 三大退休基金前十月仍大賺2.7兆元 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wRndtR0dtTVBUWGtRb2VyeFFKd2lMcnNIdXdiZHNDX1pVLXplc082SWVKZHdaSjNFZkVrU0lCWHBEbzhzc2hpVk5mb2V4eXllXzM2czRYSzA2UdIBX0FVX3lxTE1jVDJKd3VMWUVsZHpsT1NCN2RZTlBJT2RQanUyQ2FldFpnUU5oWWJTWTJQUEJGOUg2Tms0azBoTG8wZTBiT2JjZk4tRjJxV29qQTJBeUhhdU9Bb19qaF9v?oc=5",
+      "title": "2026-12-02 國際焦點經濟數據＆台股最新動態 - 聚財網",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBsOXBjVlNvVWQ4Vktfb3JVeFVfUmI0TWcwU0o2aFN5M2tjb2R1SUNPZmI1OGE2aEdFSG43VlVZMFJPMk9FQzdBMkZKSXI?oc=5",
       "source": "Google 新聞 台股",
-      "published": "2026-12-01T19:45:28+00:00"
+      "published": "2026-12-02T00:40:34+00:00"
      },
      {
-      "title": "台股V型反轉！哲哲：這檔880元以下是禮物 - 鏡週刊Mirror Media",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1laldZejBoTlBwQmdCSjZNVWdtbEZ3MWw5amJZYTF3LVp0QWkyaUpzNko4NnZ5cXBmaGQ3LVUyN3hQckVuR1JWZ2d0NndGc0V3MjBvTjlMQmhuN0pn?oc=5",
+      "title": "台股大幅修正後00929息收率反而衝破19%！維持0.38元高配息展現續航力 - ETtoday財經雲",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjTkhUODF1enQwaFdaaWJuZHowcUFBbjdPMUtFV1lQdjd2MnNONjFsUE9MazFuNTJ1R2duNkxJNHlFeEt5QzkyUUZxdG9hWkNER1HSAVBBVV95cUxOUGxaRU1GMVoxMnFNVWxfOGNxaDBiVDAwMkVfNGp5Y2tsejZLR3pHS2p2MGJ5R19ZMjRQTUM3blBQTEpNbFBYZjFka2VDRlFJWA?oc=5",
       "source": "Google 新聞 台股",
-      "published": "2026-12-01T19:00:00+00:00"
+      "published": "2026-12-02T00:30:00+00:00"
      },
      {
-      "title": "黃仁勳赴國會約談！輝達股價仍狂飆4% 美股四大指數走揚、台積電ADR勁揚2.5% - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMiuANBVV95cUxQX0pJUnQ3VHdINU56Vkg4UXN5SXVrRk1fdkg0WlF5QzJqWlE0VXZjdmxpTU9XcktIZ3dJSG45bVRMN3d6aHg2LWFGck1tcFZ4NFFJa3FBbzFhNmF5Qlh6d0tzRmF6OTJzTzNMUmYxbV9RakY4dHkzeWFhUFNXYVBlcTJ3UkJXcGJlTG1wSDdvWlc0UHd2SmpEa3JFNS1MYVpCZHlPYjV4UGo5R0NRS2pCcW8zT1BJN1d6SGtKRkkxZ01JWmhIbmxaSEVyVXA4ZlhXQ1JOeUVBbUsxeUxxZ21heXdmZjJFYlpBMk9EVFJ0VXBUSHEtRkhkdGlVQjdrbWhhdHBQRXppcmVfbmVMWFFFcElaNjZ0OGhSM0hra0Y4TmtBNFNLd2hoSzFWUGhiRUdLMlN4b0tObl9ZODhRbTZXV2lWS2YwOGJnUXJLZFBiTUl4ZFZCR2RQQWZwNzZadUF4ODdWQ0NNLVRHRFdyQlZ6LXNXcWxPTzR4WW5UZWdPUlA2S0hwQVpKYkR3QW1VeFRWUWVfTUVQZ2FUNnBuQmxTOUs1SUlxdGxYM1NUaFpHZF9BSXBZNlJCRA?oc=5",
-      "source": "Google 新聞 財經",
-      "published": "2026-12-01T15:10:00+00:00"
+      "title": "台股4萬2穩了？韓股漲近3％ 日經飆逾千點 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5BNW9tTmVxXzh3bU1nY1B0V2JxeU5aR18zT1NGaHA0c2Zjc0Q2X2ljMG43NWlpZ3hhc3dDQ2FyY2luTVRld1pObkxZU0tSbk0tbXVzZVJHWEY?oc=5",
+      "source": "Google 新聞 台股",
+      "published": "2026-12-02T00:19:10+00:00"
      },
      {
-      "title": "紐時揭台灣晶片製造大勝原因：政府以商業眼光扶持",
-      "url": "https://www.cna.com.tw/news/afe/202612010340.aspx",
+      "title": "主動統一台股增長ETF預計配息0.47元 掛牌後首次縮水 - 經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QaGFpX1dGcDdSZ3VPMEh2Um45LWdSV3FVeGNRR2NsWUFLNUJFVTdtM3pYUzFUYV84RzFuaHVFOE04YmI5NXJNdWk2blJ6Q2xKRExralpiSEo3d9IBX0FVX3lxTFBvLVcxaFBiOXktTkNSSlRaQUZnR0kzZjZoNGN2Q1E1X25NN2U0VjdrdFFEa3d0U3dQQjhaeTFwWE5ZWk8zTUZMQ3h3OEdvSDgwMVdPZ3lzV2RscUtRMlhF?oc=5",
+      "source": "Google 新聞 台股",
+      "published": "2026-12-02T00:12:27+00:00"
+     },
+     {
+      "title": "費半漲4.71% 投顧：台股觀察量能與AI股輪動",
+      "url": "https://www.cna.com.tw/news/afe/202612020019.aspx",
       "source": "中央社 財經",
-      "published": "2026-12-01T13:29:20+00:00"
+      "published": "2026-12-01T23:56:03+00:00"
      }
     ]
    }
   ],
   "ai_news": [
    {
-    "title": "家長起訴谷歌，要求禁止在課堂上使用Gemini人工智能工具 - TradingView",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13bzRQY2R5UzB1MWpQeDU1cmFQX0lfRm5BX1JCZnhpN3B2MkZnSEFVRzZ3UHJSQUlDSzZablF2ZHVob0laSGtUMWhKX2tZOTd3V0VYN0tnWmFEMWpDVEFLU0prMjFHYWpUdGF3TUVoYmxhSEx2djNV?oc=5",
-    "source": "Google 新聞 AI",
-    "published": "2026-12-01T22:11:56+00:00",
+    "title": "黃仁勳親駁輝達晶片流中國！在國會4大聲明曝光 晶片走私、機密外洩一次回應 - Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxORXpTa0drclhhMzhOMXhhNXd5TXdzMUhtM0xXaTI0dm5FOGw3dF9XRzhQOE4wQlA1TGpkNTVhbm5nZkg5RkJqZnpSbFpXMnRwT2t3VFBqZFFHa2RoODZhRTBqU0wyb1drZ01halQybmJGRnc5SjJWREswT2Jkb3VSVWpZLTB1YkNSQ1A4cTN6LUpFOE0xd0ROODZZQUpGaFE5dU5JMDR1TUJLcEN3eXhjS2c3dEszb1BkSUlMLW5LRldaeXBXMFRJT0VsVm1NSnJYcVpXeGdndjhQbjROb3V6OWwyX3N2M1VsOGpZUVZES0Z3SWlqZVR3dVhreXRmN2NXY1JQN19qRnJuY3c0WF9JZlp4cUdJdzhiODYtTlBWdlFMX2JZZGdpVWJpY2lqUVhRSmJvcGpGOUtNMUJrT1NNcFFFRjBkb0ExZFRuc2FDM25nZjgzYVRLQjBsSHpkd0NPM1hDWHd0dVlxbThaa2dyLUt2WlNiQlRWbno0UENscjNKcjB0ZEhKZHdZMWQwenhKY3FpWXBBQkpuRnJPX0Vza2hQdnFHOHpyV3RlX3Z6dlVzSDRWRGtRbjVmaWl0czhySEZZYk1WUjBwcHdROEpHNmNOMGNuUQ?oc=5",
+    "source": "Google 新聞 AI 產業",
+    "published": "2026-12-02T00:25:33+00:00",
+    "category": "晶片"
+   },
+   {
+    "title": "【即時新聞】OpenAI(OPENAI)擴展合作夥伴陣容，攜手Strada升級保險業代理式AI平台 - CMoney投資網誌",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUUU5WUdYd2E3SDFqaUl0Vkk1b243WGVLSzRCWW96eGc4SWNXVy1pSXIzX3loalhMNEw4b01uTzJHUlZrR0VldHlkc2RrQWo1LVNweVM4bzA5b2c1X3VKQmpINmFZZ0JoVGNRWWRmV3hDT0F4OEJNdmhyVEV1OXJ6Ny1pbkJnSll4d25pOGRxdEQ?oc=5",
+    "source": "Google 新聞 AI 產業",
+    "published": "2026-12-02T00:11:09+00:00",
     "category": "模型"
    },
    {
-    "title": "【即時新聞】輝達(NVDA)領軍晶片股大漲，半導體類股市值狂飆逾5500億美元！ - CMoney投資網誌",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQlNfeHVwZTk4MUVCSFdueTl6WDY0alFuc1lGVFJIeGh0eFJNQ2FfVF9jaDB3eEllbHhfcnlaV1VRY3UteXQ1U3k4LXBxR1BUaXlhRHJUQ3ZBSGdMdi0zc1dRNnNlMzExN3Fya2J1Ul9hU19WeG5lcnFiRG5VMC0tV29FS3VWeEdPTXAyLXQycVM?oc=5",
+    "title": "【即時新聞】川普力挺黃仁勳重返輝達(NVDA)，華爾街關注公司治理與國安風險 - CMoney投資網誌",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNGtMYVlqYW45SERxNFN3SnhGVmxXYVFUeHRUTmxsMnN4STBrbXhiWG1SZDNUOEh4cDRmLXoxYmI0UHJ3ODN5NzJVR1YyS05fcUt5aVN4ZzBDdkpuVXlIaDcyMV9sNDFUcXVUWXN2US01Z1lrOFdzeTNSRkdSdGdnN3ZFTDVzeEh4NktlSHhONXU?oc=5",
     "source": "Google 新聞 AI 產業",
-    "published": "2026-12-01T22:07:42+00:00",
+    "published": "2026-12-02T00:03:56+00:00",
     "category": "晶片"
    },
    {
-    "title": "【即時新聞】輝達(NVDA)與博通領軍上漲5千億市值！半導體類股創近30年最佳12月開局 - CMoney投資網誌",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYzcxMVlFWm5xTldTTXBiR19LY201ZTNuZlEtM0U5ZzZyX1lpNlJwZm1zRWJuV1R4X2lld0ZnLU00dUhyTzhTT2ltVlZ4S0Z5YzJUVDVCSTBuaXJ2cmVZSVhKa0FZWmRrWkRLbWRzMXRsYm41WkpsdHZISF9uNzNEYUNVU2o2bFhpTkdGU2VLZmU?oc=5",
+    "title": "【即時新聞】輝達(NVDA)收漲2.7%！重組董事會挑戰黃仁勳核心面臨3大難題 - CMoney投資網誌",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdTRlbHBNUmdadzNLVkFTY2VKTW15OWp6X184NEZSSm9JNW5fMmhDU3pDbFhHaTdKdjk1LTFTWWFNX2NQeEFkQ1NJS0R6bFZ1aTVORll3UFFBWHRUYWQ0MnBLeWsyWnJuNUN5SFBiQTRseml1aTJJSUc2YW56NHFqUmZCMGdMR2dKLUNnb2tuU2g?oc=5",
     "source": "Google 新聞 AI 產業",
-    "published": "2026-12-01T22:06:28+00:00",
+    "published": "2026-12-02T00:02:43+00:00",
     "category": "晶片"
    },
    {
-    "title": "〈美股盤後〉AI交易熱再起 標普、那指12月開紅盤 輝達等晶片股續反彈 - 鉅亨網",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4tMTNBSEtpZGo4QXFOMHVNaTM3QkJUeWlkdUl6d1hKUkEzMjBDdDY4SjF4TFpaUTF3QkU3SXNXUUR5N05sT3pBUks3eG1tYjQ?oc=5",
-    "source": "Google 新聞 美股",
-    "published": "2026-12-01T21:43:31+00:00",
-    "category": "晶片"
-   },
-   {
-    "title": "輝達將川普的人工智慧改名計畫帶上華府舞台 黃仁勳面對國會 - Business Insider Taiwan",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1icVRNcFpFVE51WW94NU9ITF8zTmlabU5qYXV3TDFwdHRLYmRYU24yaDhka1VOX3doWXM4VkRpNDNyeWROVWlRRGg1T3lVWTBIUnVoZGVKNA?oc=5",
-    "source": "Google 新聞 AI",
-    "published": "2026-12-01T21:26:40+00:00",
-    "category": "晶片"
-   },
-   {
-    "title": "【即時新聞】輝達(NVDA)迎AI融資狂潮！企業砸402億美元卡位晶片，當心隱形債？ - CMoney投資網誌",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPajBaX0UyWU0zb1dySFFlZ3YxZXI0QUpTQ2szMXZyNS1ISjVxNHRlWlQ0VDlSdU9uX0hrQ2RXMG40QzhTeVAwZ1dYNVJQd1pDZEFVSFg5Szh5V0NyV3RrQnYzVFM1LUJqQ0tQUElOaHBXaE1nSjROeHRUZi1sdC1TSzRXLWVDU3pKZl9tQklwV24?oc=5",
+    "title": "【即時新聞】輝達(NVDA)黃仁勳否認涉密！川普力挺曝最高持有5500萬美元持股 - CMoney投資網誌",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOTVjcFZ2TDl4NmRPT1pYRXlMa21zRzVBYnFKWnZlNlI4ZVU1eDlqNFc1UmhIa2FtNXRZS1BHRjdleDVfQUgzVERmdkJfNmRyZFRodTlIRHBQT0lOTVhQeEFVQ0pBSEwySGZsSG1mQ3RLMF9wcGhuZnZEc3Y0Z1drZVRPZ19YNTFhNzM1TzZkemk?oc=5",
     "source": "Google 新聞 AI 產業",
-    "published": "2026-12-01T21:03:04+00:00",
+    "published": "2026-12-02T00:01:36+00:00",
     "category": "晶片"
    },
    {
-    "title": "【即時新聞】Cerebras(CBRS)飆漲逾19%！宣布聯手輝達進軍AI推論市場 - CMoney投資網誌",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYUNRcWpXQi1pVlg1b2Nvcll1OUpJaS1PQnVKVF9Qb3ctWVVUUklLQ0txYlpJVldEWkJjNnlEODVienh5T0VPdkczcmZuRXJqd1FVVlFQR2JRaFRDdjRuajVsRWNacjUyS3REcm1SaU90X25ycXBtLW9LLWdZN01QdGo0d1NaVXJyWTR6dFZwWVU?oc=5",
+    "title": "AI 霸權時代的公司治理震撼：Nvidia 董事會風暴、OpenAI 佈局保險業，華爾街監管與國安紅線同步收緊 - CMoney投資網誌",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVkpSTkdob1RxRE9uTG80OTA0Wm0tQm0td2xSanhxRWVkQUJzWklkeUFXY256cWthUzRXVk1GSGRObVJ5TC1rTWdHYUVZSVhoWjNjU0VNOFhucFRYazBnNEpka0dncFd6VVpKZGJyUWUzZFphRmZjcUlfRk9FWV8tMDk1cENINnBNQmJITmZB?oc=5",
     "source": "Google 新聞 AI 產業",
-    "published": "2026-12-01T21:00:16+00:00",
-    "category": "晶片"
+    "published": "2026-12-02T00:00:29+00:00",
+    "category": "模型"
    },
    {
-    "title": "FBI助美企禦AI網攻 英揆警告人工智能超越人類監督 全球轉捩點 - 20261202 - 國際 - 明報新聞網",
-    "url": "https://news.google.com/rss/articles/CBMixANBVV95cUxPYnZMOGZqNjMyTmlaUG9OS1NuWVJmbnB5bnN3ZEdheUtLQUJlbTdabDJLSzN1bUtsNkZ3TTFnbTRTdjRncUhycmUwdXEzZXFIcDVVRXRyUG1PdFBTRjFLSkgtaFh6aXp0U0p4b3ZLcm5yOFVrdWdobFFGM3ZCMkhsVE14b2t1ZnZ6a0sycTdfRHI1MG9EVFoxZTluMmhQb3diMXlNNVQ4aklsdlFtNktwYzB5WWdtS2V5SXUyQ3BTNTFETDhCOUpsTjBtNnJESmtyY3o5TXAyLVN2VEpYX2ZITE02Q0kzQW1fb0FRVU5aYlF0VlNYS2h2Y1FldWg4YlhGN1I3TlJfcDFxMXN4bmZUeUhFOUtocmN3MlUyMk0yNmtQMGkxa2NRakt6WVkyOTJ6WGlJb293X2ZXellob1F4NGlNN004aDM4dU0tZGdHRkNiaXpkdExBZDBRTElQbF9sd2dhWFlUMkVaV3lTV2FiZ25FLWNuOGstSlRWVDMzbUd1aTFGUDBXVGlyYjl2RzJLcUdHUEFNQ0s0SkVXSFFsVmsteTFmdURWV1hMMjY3MWgyRDNLYUt6VUNCbzRKVFNma3JRQg?oc=5",
-    "source": "Google 新聞 AI",
-    "published": "2026-12-01T20:30:00+00:00",
+    "title": "費半漲4.71% 投顧：台股觀察量能與AI股輪動",
+    "url": "https://www.cna.com.tw/news/afe/202612020019.aspx",
+    "source": "中央社 財經",
+    "published": "2026-12-01T23:56:03+00:00",
     "category": "應用"
    },
    {
-    "title": "【即時新聞】輝達(NVDA)董事會恐大洗牌！黃仁勳風波延燒，5名高層離職機率破兩成 - CMoney投資網誌",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUW5Tc2xuZFplQmhGZXpmVGE2N0hJVXhDS3hrNmc4MDN2LUpHNm5LalU2VjVsbllLN0tDdlVpeG1VUTI4STBEcHdyemc5X3VXWDVCbHZOa1ZUMVYzNFRaVmNOUFdLbm13WXZyNlpDTENFd3RjRmJ5SF84cXI0aVFtYUQ3M3ZheXhoWkk2Qk1jUkg?oc=5",
+    "title": "費半漲4.71% 投顧：台股觀察量能與AI股輪動| 證券 - 中央社 CNA",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5rOXFTRi0yMXUyZFhObEh1NHUySUpGcFNEVHc5eFdrUEVpVXlRRXpTY3ZzdXFLbDhnbWZ3S1NlNjJ0MGFyTU1WNUlWTXBiNmoySFhZTkN3dVlscDAwNGc?oc=5",
+    "source": "Google 新聞 台股",
+    "published": "2026-12-01T23:56:00+00:00",
+    "category": "應用"
+   },
+   {
+    "title": "輝達財務長背書 新雲端業者CoreWeave漲超6%、Nebius飆逾8% - 鉅亨網",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5CWGs1VHZfYkVLTWhPb3RTWVRON2QxdzhxSWxCa2Z1eHFTOUJJWFB6eWJ6aERaYVc4anNRRWhGTU1acFRIaEdkS1JHVQ?oc=5",
     "source": "Google 新聞 AI 產業",
-    "published": "2026-12-01T20:05:57+00:00",
+    "published": "2026-12-01T23:20:40+00:00",
     "category": "晶片"
    },
    {
-    "title": "輝達財務長：公司成長不受出口管制影響、未見AI支出見頂",
-    "url": "https://www.cna.com.tw/news/aopl/202612020009.aspx",
-    "source": "中央社 財經",
-    "published": "2026-12-01T20:02:35+00:00",
+    "title": "【即時新聞】輝達(NVDA)領漲費半飆逾4%，AI需求帶動美股無視殖利率攀升強彈 - CMoney投資網誌",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNENNdHhDUVk3cEV2bkFQeHNROUVLcGlYR2lVUlBoRFdSWEdTWjhVVFdKMm1XZlpTQURQTVJYVzBidm4zRDJjbGtQdEEtYXRlODRoMlNVcENxTjRWSEllSUp3MUhiRHhfeGRhTDA0RFpGd0JTS0VEdHFramhzZVRUOGcwdFhkLTZkbmI4MEVIbi0?oc=5",
+    "source": "Google 新聞 AI 產業",
+    "published": "2026-12-01T23:16:25+00:00",
     "category": "晶片"
    }
   ]
@@ -3324,11 +3334,11 @@
      "count": 5
     },
     "price": {
-     "avg_1m": -18.95,
+     "avg_1m": -19.36,
      "bench": "^SOX",
      "bench_name": "費城半導體",
      "bench_1m": -7.54,
-     "gap": -11.41,
+     "gap": -11.82,
      "note": "訊號轉強，但股價近一個月沒有跑贏對照指數，值得追蹤",
      "bench_last": 9883.19,
      "bench_as_of": "2026-12-01"
@@ -3559,10 +3569,12 @@
       "market": "美股",
       "as_of": "2026-12-01",
       "last": 93.87,
-      "change_pct": 4.5,
-      "chg_1m": -34.75,
+      "change_pct": 4.61,
+      "chg_1m": -46.54,
       "range_pos": 0.26,
       "spark": [
+       175.6,
+       166.26,
        143.86,
        134.38,
        140.82,
@@ -3578,12 +3590,10 @@
        99.65,
        97.03,
        94.39,
-       79.24,
-       87.71,
-       77.95,
-       73.61,
-       85.36,
-       89.83,
+       77.9,
+       73.51,
+       83.12,
+       89.73,
        93.87
       ]
      },
@@ -3591,13 +3601,12 @@
       "symbol": "000660.KS",
       "name": "SK 海力士",
       "market": "韓股",
-      "as_of": "2026-12-01",
-      "last": 1260000.0,
-      "change_pct": 1.86,
-      "chg_1m": -14.4,
-      "range_pos": 0.309,
+      "as_of": "2026-12-02",
+      "last": 1316000.0,
+      "change_pct": 4.44,
+      "chg_1m": -5.87,
+      "range_pos": 0.332,
       "spark": [
-       1472000.0,
        1398000.0,
        1396000.0,
        1264000.0,
@@ -3618,7 +3627,8 @@
        1053000.0,
        1110000.0,
        1237000.0,
-       1260000.0
+       1260000.0,
+       1316000.0
       ]
      }
     ]
@@ -4234,11 +4244,11 @@
      "count": 5
     },
     "price": {
-     "avg_1m": -18.23,
+     "avg_1m": -16.87,
      "bench": "^SOX",
      "bench_name": "費城半導體",
      "bench_1m": -7.54,
-     "gap": -10.69,
+     "gap": -9.33,
      "note": "訊號轉強，但股價近一個月沒有跑贏對照指數，值得追蹤",
      "bench_last": 9883.19,
      "bench_as_of": "2026-12-01"
@@ -4501,13 +4511,12 @@
       "symbol": "8035.T",
       "name": "東京威力",
       "market": "美股",
-      "as_of": "2026-12-01",
-      "last": 8605.0,
-      "change_pct": -1.35,
-      "chg_1m": -14.25,
-      "range_pos": 0.264,
+      "as_of": "2026-12-02",
+      "last": 9189.0,
+      "change_pct": 6.79,
+      "chg_1m": -3.42,
+      "range_pos": 0.324,
       "spark": [
-       10035.0,
        9514.0,
        10005.0,
        9663.0,
@@ -4528,7 +4537,8 @@
        7871.0,
        8220.0,
        8723.0,
-       8605.0
+       8605.0,
+       9189.0
       ]
      }
     ]
@@ -8090,7 +8100,7 @@
       "auto": true,
       "url": "https://finance.yahoo.com/quote/CL=F",
       "trend": "up",
-      "value": "近一個月 -17.1%，現在 86.33（價格上漲對這條鏈不利）",
+      "value": "近一個月 -17.3%，現在 86.14（價格上漲對這條鏈不利）",
       "as_of": "2026-12-01",
       "label": "原油 WTI下跌（對這條鏈有利）"
      },
@@ -8555,7 +8565,7 @@
       "auto": true,
       "url": "https://finance.yahoo.com/quote/CL=F",
       "trend": "down",
-      "value": "近一個月 -17.1%，現在 86.33",
+      "value": "近一個月 -17.3%，現在 86.14",
       "as_of": "2026-12-01"
      }
     ],
@@ -8815,7 +8825,7 @@
       "auto": true,
       "url": "https://finance.yahoo.com/quote/HG=F",
       "trend": "down",
-      "value": "近一個月 -13.4%，現在 5.59",
+      "value": "近一個月 -13.8%，現在 5.57",
       "as_of": "2026-12-01"
      }
     ],
@@ -11163,357 +11173,13 @@
    }
   ],
   "revenue_latest": {
-   "3576": {
+   "2345": {
     "ym": "2026-10",
-    "name": "聯合再生",
-    "rev": 244202.0,
-    "yoy": 3.0,
-    "mom": -6.22,
-    "ytd_yoy": -12.43
-   },
-   "2368": {
-    "ym": "2026-10",
-    "name": "金像電",
-    "rev": 9912991.0,
-    "yoy": 76.18,
-    "mom": 6.36,
-    "ytd_yoy": 69.88
-   },
-   "2610": {
-    "ym": "2026-10",
-    "name": "華航",
-    "rev": 22156285.0,
-    "yoy": 22.36,
-    "mom": 5.84,
-    "ytd_yoy": 20.25
-   },
-   "6412": {
-    "ym": "2026-10",
-    "name": "群電",
-    "rev": 1922596.0,
-    "yoy": -22.7,
-    "mom": -20.34,
-    "ytd_yoy": -12.14
-   },
-   "2912": {
-    "ym": "2026-10",
-    "name": "統一超",
-    "rev": 32077514.0,
-    "yoy": 7.26,
-    "mom": 2.0,
-    "ytd_yoy": 5.88
-   },
-   "2375": {
-    "ym": "2026-10",
-    "name": "凱美",
-    "rev": 587541.0,
-    "yoy": 45.31,
-    "mom": -15.06,
-    "ytd_yoy": 20.69
-   },
-   "8033": {
-    "ym": "2026-10",
-    "name": "雷虎",
-    "rev": 126675.0,
-    "yoy": 8.37,
-    "mom": 7.73,
-    "ytd_yoy": 14.86
-   },
-   "6770": {
-    "ym": "2026-10",
-    "name": "力積電",
-    "rev": 8027766.0,
-    "yoy": 94.19,
-    "mom": 4.73,
-    "ytd_yoy": 56.98
-   },
-   "3026": {
-    "ym": "2026-10",
-    "name": "禾伸堂",
-    "rev": 1431792.0,
-    "yoy": 33.35,
-    "mom": -10.39,
-    "ytd_yoy": 22.41
-   },
-   "1303": {
-    "ym": "2026-10",
-    "name": "南亞",
-    "rev": 34942477.0,
-    "yoy": 64.6,
-    "mom": 1.51,
-    "ytd_yoy": 30.51
-   },
-   "2618": {
-    "ym": "2026-10",
-    "name": "長榮航",
-    "rev": 23181616.0,
-    "yoy": 22.63,
-    "mom": 11.72,
-    "ytd_yoy": 19.81
-   },
-   "1476": {
-    "ym": "2026-10",
-    "name": "儒鴻",
-    "rev": 3400269.0,
-    "yoy": 10.68,
-    "mom": -3.08,
-    "ytd_yoy": 5.92
-   },
-   "3583": {
-    "ym": "2026-10",
-    "name": "辛耘",
-    "rev": 1101175.0,
-    "yoy": 25.55,
-    "mom": 5.81,
-    "ytd_yoy": 9.17
-   },
-   "1201": {
-    "ym": "2026-10",
-    "name": "味全",
-    "rev": 1881640.0,
-    "yoy": 4.43,
-    "mom": -0.65,
-    "ytd_yoy": -1.65
-   },
-   "2231": {
-    "ym": "2026-10",
-    "name": "為升",
-    "rev": 227371.0,
-    "yoy": -27.88,
-    "mom": -18.08,
-    "ytd_yoy": -15.84
-   },
-   "6505": {
-    "ym": "2026-10",
-    "name": "台塑化",
-    "rev": 77551120.0,
-    "yoy": 76.0,
-    "mom": -10.79,
-    "ytd_yoy": 26.55
-   },
-   "2357": {
-    "ym": "2026-10",
-    "name": "華碩",
-    "rev": 107619902.0,
-    "yoy": 62.25,
-    "mom": 10.67,
-    "ytd_yoy": 41.13
-   },
-   "2337": {
-    "ym": "2026-10",
-    "name": "旺宏",
-    "rev": 8413362.0,
-    "yoy": 217.19,
-    "mom": 0.55,
-    "ytd_yoy": 161.49
-   },
-   "2330": {
-    "ym": "2026-10",
-    "name": "台積電",
-    "rev": 586890319.0,
-    "yoy": 59.71,
-    "mom": 14.66,
-    "ytd_yoy": 43.29
-   },
-   "1101": {
-    "ym": "2026-10",
-    "name": "台泥",
-    "rev": 16357176.0,
-    "yoy": 17.83,
-    "mom": 14.21,
-    "ytd_yoy": 4.93
-   },
-   "5347": {
-    "ym": "2026-10",
-    "name": "世界",
-    "rev": 4711355.0,
-    "yoy": 20.53,
-    "mom": -20.2,
-    "ytd_yoy": 18.25
-   },
-   "2474": {
-    "ym": "2026-10",
-    "name": "可成",
-    "rev": 1265821.0,
-    "yoy": -12.9,
-    "mom": 23.12,
-    "ytd_yoy": -31.37
-   },
-   "2344": {
-    "ym": "2026-10",
-    "name": "華邦電",
-    "rev": 29360613.0,
-    "yoy": 256.96,
-    "mom": 3.94,
-    "ytd_yoy": 195.45
-   },
-   "2382": {
-    "ym": "2026-10",
-    "name": "廣達",
-    "rev": 353250414.0,
-    "yoy": 103.96,
-    "mom": 8.59,
-    "ytd_yoy": 99.89
-   },
-   "2882": {
-    "ym": "2026-10",
-    "name": "國泰金",
-    "rev": 22930456.0,
-    "yoy": -61.4,
-    "mom": 12.38,
-    "ytd_yoy": 12.01
-   },
-   "4583": {
-    "ym": "2026-10",
-    "name": "台灣精銳",
-    "rev": 299122.0,
-    "yoy": 21.61,
-    "mom": 5.72,
-    "ytd_yoy": 17.48
-   },
-   "1519": {
-    "ym": "2026-10",
-    "name": "華城",
-    "rev": 1888681.0,
-    "yoy": -15.38,
-    "mom": -6.89,
-    "ytd_yoy": -2.49
-   },
-   "2409": {
-    "ym": "2026-10",
-    "name": "友達",
-    "rev": 20778949.0,
-    "yoy": -0.65,
-    "mom": -11.22,
-    "ytd_yoy": -1.97
-   },
-   "5483": {
-    "ym": "2026-10",
-    "name": "中美晶",
-    "rev": 6812679.0,
-    "yoy": 13.16,
-    "mom": -4.91,
-    "ytd_yoy": 5.38
-   },
-   "1536": {
-    "ym": "2026-10",
-    "name": "和大",
-    "rev": 491011.0,
-    "yoy": 18.52,
-    "mom": 46.76,
-    "ytd_yoy": 2.7
-   },
-   "1533": {
-    "ym": "2026-10",
-    "name": "車王電",
-    "rev": 270003.0,
-    "yoy": -28.79,
-    "mom": -9.42,
-    "ytd_yoy": 29.41
-   },
-   "3363": {
-    "ym": "2026-10",
-    "name": "上詮",
-    "rev": 228769.0,
-    "yoy": 70.35,
-    "mom": 2.01,
-    "ytd_yoy": 0.24
-   },
-   "3017": {
-    "ym": "2026-10",
-    "name": "奇鋐",
-    "rev": 22102758.0,
-    "yoy": 34.35,
-    "mom": 5.16,
-    "ytd_yoy": 65.58
-   },
-   "8046": {
-    "ym": "2026-10",
-    "name": "南電",
-    "rev": 6288839.0,
-    "yoy": 69.67,
-    "mom": 12.59,
-    "ytd_yoy": 44.95
-   },
-   "6116": {
-    "ym": "2026-10",
-    "name": "彩晶",
-    "rev": 748926.0,
-    "yoy": -15.59,
-    "mom": -0.98,
-    "ytd_yoy": -1.62
-   },
-   "2615": {
-    "ym": "2026-10",
-    "name": "萬海",
-    "rev": 23441009.0,
-    "yoy": 124.36,
-    "mom": 7.65,
-    "ytd_yoy": 35.92
-   },
-   "3481": {
-    "ym": "2026-10",
-    "name": "群創",
-    "rev": 18464895.0,
-    "yoy": 1.41,
-    "mom": -7.65,
-    "ytd_yoy": 9.67
-   },
-   "6446": {
-    "ym": "2026-10",
-    "name": "藥華藥",
-    "rev": 2836628.0,
-    "yoy": 102.02,
-    "mom": 7.64,
-    "ytd_yoy": 85.67
-   },
-   "2609": {
-    "ym": "2026-10",
-    "name": "陽明",
-    "rev": 21044122.0,
-    "yoy": 82.45,
-    "mom": -3.02,
-    "ytd_yoy": 23.2
-   },
-   "2637": {
-    "ym": "2026-10",
-    "name": "慧洋-KY",
-    "rev": 2254891.0,
-    "yoy": 31.25,
-    "mom": 12.07,
-    "ytd_yoy": 33.34
-   },
-   "9904": {
-    "ym": "2026-10",
-    "name": "寶成",
-    "rev": 22214412.0,
-    "yoy": 3.01,
-    "mom": 3.82,
-    "ytd_yoy": -0.15
-   },
-   "2303": {
-    "ym": "2026-10",
-    "name": "聯電",
-    "rev": 25197532.0,
-    "yoy": 18.33,
-    "mom": -0.6,
-    "ytd_yoy": 16.33
-   },
-   "1477": {
-    "ym": "2026-10",
-    "name": "聚陽",
-    "rev": 2448949.0,
-    "yoy": 15.05,
-    "mom": -16.44,
-    "ytd_yoy": 1.28
-   },
-   "1301": {
-    "ym": "2026-10",
-    "name": "台塑",
-    "rev": 15583812.0,
-    "yoy": 16.21,
-    "mom": 3.77,
-    "ytd_yoy": 0.95
+    "name": "智邦",
+    "rev": 44662669.0,
+    "yoy": 91.16,
+    "mom": 10.56,
+    "ytd_yoy": 65.81
    },
    "2301": {
     "ym": "2026-10",
@@ -11523,389 +11189,13 @@
     "mom": 6.49,
     "ytd_yoy": 26.8
    },
-   "1605": {
+   "3576": {
     "ym": "2026-10",
-    "name": "華新",
-    "rev": 16092902.0,
-    "yoy": 18.46,
-    "mom": 1.27,
-    "ytd_yoy": 4.73
-   },
-   "2327": {
-    "ym": "2026-10",
-    "name": "國巨*",
-    "rev": 17597421.0,
-    "yoy": 55.01,
-    "mom": 3.1,
-    "ytd_yoy": 38.26
-   },
-   "1590": {
-    "ym": "2026-10",
-    "name": "亞德客-KY",
-    "rev": 3564760.0,
-    "yoy": 32.17,
-    "mom": -6.45,
-    "ytd_yoy": 33.09
-   },
-   "3008": {
-    "ym": "2026-10",
-    "name": "大立光",
-    "rev": 5845633.0,
-    "yoy": -7.05,
-    "mom": 1.15,
-    "ytd_yoy": 0.97
-   },
-   "4938": {
-    "ym": "2026-10",
-    "name": "和碩",
-    "rev": 188075425.0,
-    "yoy": 59.62,
-    "mom": -12.42,
-    "ytd_yoy": 19.69
-   },
-   "1609": {
-    "ym": "2026-10",
-    "name": "大亞",
-    "rev": 3282524.0,
-    "yoy": 14.25,
-    "mom": -8.12,
-    "ytd_yoy": 20.46
-   },
-   "2542": {
-    "ym": "2026-10",
-    "name": "興富發",
-    "rev": 5277002.0,
-    "yoy": 31.68,
-    "mom": -13.81,
-    "ytd_yoy": 185.48
-   },
-   "2408": {
-    "ym": "2026-10",
-    "name": "南亞科",
-    "rev": 46476051.0,
-    "yoy": 487.73,
-    "mom": 3.07,
-    "ytd_yoy": 602.15
-   },
-   "2421": {
-    "ym": "2026-10",
-    "name": "建準",
-    "rev": 1981738.0,
-    "yoy": 24.36,
-    "mom": -3.28,
-    "ytd_yoy": 20.9
-   },
-   "3532": {
-    "ym": "2026-10",
-    "name": "台勝科",
-    "rev": 1373094.0,
-    "yoy": 28.84,
-    "mom": 1.75,
-    "ytd_yoy": 21.17
-   },
-   "2467": {
-    "ym": "2026-10",
-    "name": "志聖",
-    "rev": 1013344.0,
-    "yoy": 80.68,
-    "mom": 7.21,
-    "ytd_yoy": 83.8
-   },
-   "3665": {
-    "ym": "2026-10",
-    "name": "貿聯-KY",
-    "rev": 11846162.0,
-    "yoy": 79.99,
-    "mom": 26.94,
-    "ytd_yoy": 44.44
-   },
-   "3037": {
-    "ym": "2026-10",
-    "name": "欣興",
-    "rev": 18986087.0,
-    "yoy": 67.62,
-    "mom": 1.8,
-    "ytd_yoy": 40.88
-   },
-   "3711": {
-    "ym": "2026-10",
-    "name": "日月光投控",
-    "rev": 88615136.0,
-    "yoy": 47.13,
-    "mom": 0.55,
-    "ytd_yoy": 32.18
-   },
-   "2027": {
-    "ym": "2026-10",
-    "name": "大成鋼",
-    "rev": 13310766.0,
-    "yoy": 44.8,
-    "mom": 7.37,
-    "ytd_yoy": 36.04
-   },
-   "2353": {
-    "ym": "2026-10",
-    "name": "宏碁",
-    "rev": 26391359.0,
-    "yoy": 24.3,
-    "mom": -24.03,
-    "ytd_yoy": 24.02
-   },
-   "4979": {
-    "ym": "2026-10",
-    "name": "華星光",
-    "rev": 558485.0,
-    "yoy": 75.42,
-    "mom": -2.83,
-    "ytd_yoy": 31.61
-   },
-   "3034": {
-    "ym": "2026-10",
-    "name": "聯詠",
-    "rev": 10052415.0,
-    "yoy": 27.59,
-    "mom": -2.85,
-    "ytd_yoy": 8.29
-   },
-   "2383": {
-    "ym": "2026-10",
-    "name": "台光電",
-    "rev": 24472758.0,
-    "yoy": 203.08,
-    "mom": 13.66,
-    "ytd_yoy": 114.06
-   },
-   "1216": {
-    "ym": "2026-10",
-    "name": "統一",
-    "rev": 57098980.0,
-    "yoy": 5.3,
-    "mom": -7.61,
-    "ytd_yoy": 4.35
-   },
-   "3131": {
-    "ym": "2026-10",
-    "name": "弘塑",
-    "rev": 752995.0,
-    "yoy": 30.54,
-    "mom": 0.79,
-    "ytd_yoy": 27.44
-   },
-   "2377": {
-    "ym": "2026-10",
-    "name": "微星",
-    "rev": 19460578.0,
-    "yoy": -5.64,
-    "mom": -2.26,
-    "ytd_yoy": -5.51
-   },
-   "1102": {
-    "ym": "2026-10",
-    "name": "亞泥",
-    "rev": 5430557.0,
-    "yoy": -6.9,
-    "mom": -19.18,
-    "ytd_yoy": -5.32
-   },
-   "2605": {
-    "ym": "2026-10",
-    "name": "新興",
-    "rev": 788176.0,
-    "yoy": 91.69,
-    "mom": 32.77,
-    "ytd_yoy": 48.19
-   },
-   "2891": {
-    "ym": "2026-10",
-    "name": "中信金",
-    "rev": 17632633.0,
-    "yoy": -35.41,
-    "mom": -17.34,
-    "ytd_yoy": 21.81
-   },
-   "6442": {
-    "ym": "2026-10",
-    "name": "光聖",
-    "rev": 1837262.0,
-    "yoy": 82.56,
-    "mom": -10.86,
-    "ytd_yoy": 54.02
-   },
-   "2002": {
-    "ym": "2026-10",
-    "name": "中鋼",
-    "rev": 32039940.0,
-    "yoy": 30.98,
-    "mom": 3.35,
-    "ytd_yoy": 8.44
-   },
-   "1514": {
-    "ym": "2026-10",
-    "name": "亞力",
-    "rev": 933997.0,
-    "yoy": 9.35,
-    "mom": -4.79,
-    "ytd_yoy": 8.35
-   },
-   "2356": {
-    "ym": "2026-10",
-    "name": "英業達",
-    "rev": 79966204.0,
-    "yoy": 46.02,
-    "mom": -18.93,
-    "ytd_yoy": 43.08
-   },
-   "2886": {
-    "ym": "2026-10",
-    "name": "兆豐金",
-    "rev": 6147224.0,
-    "yoy": -9.56,
-    "mom": -26.33,
-    "ytd_yoy": 13.94
-   },
-   "3324": {
-    "ym": "2026-10",
-    "name": "雙鴻",
-    "rev": 3372007.0,
-    "yoy": 44.75,
-    "mom": 16.92,
-    "ytd_yoy": 68.82
-   },
-   "3443": {
-    "ym": "2026-10",
-    "name": "創意",
-    "rev": 8433103.0,
-    "yoy": 126.96,
-    "mom": 18.02,
-    "ytd_yoy": 106.36
-   },
-   "1326": {
-    "ym": "2026-10",
-    "name": "台化",
-    "rev": 35831843.0,
-    "yoy": 61.79,
-    "mom": 7.28,
-    "ytd_yoy": 22.84
-   },
-   "2317": {
-    "ym": "2026-10",
-    "name": "鴻海",
-    "rev": 1305319612.0,
-    "yoy": 45.73,
-    "mom": 12.66,
-    "ytd_yoy": 40.4
-   },
-   "3653": {
-    "ym": "2026-10",
-    "name": "健策",
-    "rev": 3073255.0,
-    "yoy": 80.68,
-    "mom": 0.62,
-    "ytd_yoy": 50.54
-   },
-   "3260": {
-    "ym": "2026-10",
-    "name": "威剛",
-    "rev": 17063103.0,
-    "yoy": 282.34,
-    "mom": 8.48,
-    "ytd_yoy": 222.73
-   },
-   "1513": {
-    "ym": "2026-10",
-    "name": "中興電",
-    "rev": 2621659.0,
-    "yoy": 18.21,
-    "mom": 8.47,
-    "ytd_yoy": 6.27
-   },
-   "2031": {
-    "ym": "2026-10",
-    "name": "新光鋼",
-    "rev": 1773745.0,
-    "yoy": 56.19,
-    "mom": -1.66,
-    "ytd_yoy": 10.97
-   },
-   "2324": {
-    "ym": "2026-10",
-    "name": "仁寶",
-    "rev": 87151423.0,
-    "yoy": 40.75,
-    "mom": -7.71,
-    "ytd_yoy": 22.42
-   },
-   "6472": {
-    "ym": "2026-10",
-    "name": "保瑞",
-    "rev": 1989583.0,
-    "yoy": 15.91,
-    "mom": -14.43,
-    "ytd_yoy": 10.11
-   },
-   "2454": {
-    "ym": "2026-10",
-    "name": "聯發科",
-    "rev": 55025656.0,
-    "yoy": 5.77,
-    "mom": -0.67,
-    "ytd_yoy": 5.35
-   },
-   "1760": {
-    "ym": "2026-10",
-    "name": "寶齡富錦",
-    "rev": 156204.0,
-    "yoy": 16.74,
-    "mom": 13.85,
-    "ytd_yoy": 1.69
-   },
-   "2492": {
-    "ym": "2026-10",
-    "name": "華新科",
-    "rev": 4470082.0,
-    "yoy": 57.11,
-    "mom": -8.57,
-    "ytd_yoy": 28.67
-   },
-   "8299": {
-    "ym": "2026-10",
-    "name": "群聯",
-    "rev": 31530384.0,
-    "yoy": 346.27,
-    "mom": 2.91,
-    "ytd_yoy": 297.78
-   },
-   "2603": {
-    "ym": "2026-10",
-    "name": "長榮",
-    "rev": 53603471.0,
-    "yoy": 96.13,
-    "mom": 7.83,
-    "ytd_yoy": 22.25
-   },
-   "3081": {
-    "ym": "2026-10",
-    "name": "聯亞",
-    "rev": 570114.0,
-    "yoy": 182.96,
-    "mom": 5.48,
-    "ytd_yoy": 141.67
-   },
-   "2881": {
-    "ym": "2026-10",
-    "name": "富邦金",
-    "rev": 12350757.0,
-    "yoy": -83.38,
-    "mom": -36.56,
-    "ytd_yoy": 21.54
-   },
-   "3189": {
-    "ym": "2026-10",
-    "name": "景碩",
-    "rev": 5367564.0,
-    "yoy": 49.05,
-    "mom": 3.6,
-    "ytd_yoy": 35.37
+    "name": "聯合再生",
+    "rev": 244202.0,
+    "yoy": 3.0,
+    "mom": -6.22,
+    "ytd_yoy": -12.43
    },
    "2014": {
     "ym": "2026-10",
@@ -11915,37 +11205,21 @@
     "mom": 37.4,
     "ytd_yoy": -2.13
    },
-   "2379": {
+   "3017": {
     "ym": "2026-10",
-    "name": "瑞昱",
-    "rev": 11973494.0,
-    "yoy": 32.11,
-    "mom": -3.26,
-    "ytd_yoy": 17.24
+    "name": "奇鋐",
+    "rev": 22102758.0,
+    "yoy": 34.35,
+    "mom": 5.16,
+    "ytd_yoy": 65.58
    },
-   "1608": {
+   "4583": {
     "ym": "2026-10",
-    "name": "華榮",
-    "rev": 1396705.0,
-    "yoy": 62.71,
-    "mom": 26.28,
-    "ytd_yoy": 23.07
-   },
-   "6443": {
-    "ym": "2026-10",
-    "name": "元晶",
-    "rev": 86145.0,
-    "yoy": -15.37,
-    "mom": -2.58,
-    "ytd_yoy": -36.78
-   },
-   "2313": {
-    "ym": "2026-10",
-    "name": "華通",
-    "rev": 8782936.0,
-    "yoy": 24.74,
-    "mom": 1.92,
-    "ytd_yoy": 14.33
+    "name": "台灣精銳",
+    "rev": 299122.0,
+    "yoy": 21.61,
+    "mom": 5.72,
+    "ytd_yoy": 17.48
    },
    "2308": {
     "ym": "2026-10",
@@ -11955,37 +11229,37 @@
     "mom": 14.17,
     "ytd_yoy": 36.32
    },
-   "6187": {
+   "1590": {
     "ym": "2026-10",
-    "name": "萬潤",
-    "rev": 978004.0,
-    "yoy": 217.75,
-    "mom": -15.71,
-    "ytd_yoy": 68.56
+    "name": "亞德客-KY",
+    "rev": 3564760.0,
+    "yoy": 32.17,
+    "mom": -6.45,
+    "ytd_yoy": 33.09
    },
-   "2345": {
+   "8033": {
     "ym": "2026-10",
-    "name": "智邦",
-    "rev": 44662669.0,
-    "yoy": 91.16,
-    "mom": 10.56,
-    "ytd_yoy": 65.81
+    "name": "雷虎",
+    "rev": 126675.0,
+    "yoy": 8.37,
+    "mom": 7.73,
+    "ytd_yoy": 14.86
    },
-   "6669": {
+   "2353": {
     "ym": "2026-10",
-    "name": "緯穎",
-    "rev": 165131828.0,
-    "yoy": 80.94,
-    "mom": -4.34,
-    "ytd_yoy": 54.03
+    "name": "宏碁",
+    "rev": 26391359.0,
+    "yoy": 24.3,
+    "mom": -24.03,
+    "ytd_yoy": 24.02
    },
-   "2646": {
+   "2357": {
     "ym": "2026-10",
-    "name": "星宇航空",
-    "rev": 5895459.0,
-    "yoy": 59.47,
-    "mom": 18.51,
-    "ytd_yoy": 39.39
+    "name": "華碩",
+    "rev": 107619902.0,
+    "yoy": 62.25,
+    "mom": 10.67,
+    "ytd_yoy": 41.13
    },
    "6488": {
     "ym": "2026-10",
@@ -11995,45 +11269,13 @@
     "mom": -7.11,
     "ytd_yoy": -3.07
    },
-   "2049": {
+   "8046": {
     "ym": "2026-10",
-    "name": "上銀",
-    "rev": 2850292.0,
-    "yoy": 35.66,
-    "mom": 4.79,
-    "ytd_yoy": 25.11
-   },
-   "3661": {
-    "ym": "2026-10",
-    "name": "世芯-KY",
-    "rev": 10260317.0,
-    "yoy": 515.81,
-    "mom": 2.82,
-    "ytd_yoy": 72.62
-   },
-   "2606": {
-    "ym": "2026-10",
-    "name": "裕民",
-    "rev": 2176702.0,
-    "yoy": 56.87,
-    "mom": 21.02,
-    "ytd_yoy": 28.5
-   },
-   "3231": {
-    "ym": "2026-10",
-    "name": "緯創",
-    "rev": 402614772.0,
-    "yoy": 117.56,
-    "mom": 5.73,
-    "ytd_yoy": 99.53
-   },
-   "2634": {
-    "ym": "2026-10",
-    "name": "漢翔",
-    "rev": 3377119.0,
-    "yoy": 4.91,
-    "mom": 5.62,
-    "ytd_yoy": 6.95
+    "name": "南電",
+    "rev": 6288839.0,
+    "yoy": 69.67,
+    "mom": 12.59,
+    "ytd_yoy": 44.95
    },
    "1503": {
     "ym": "2026-10",
@@ -12043,6 +11285,342 @@
     "mom": -1.77,
     "ytd_yoy": 10.02
    },
+   "3532": {
+    "ym": "2026-10",
+    "name": "台勝科",
+    "rev": 1373094.0,
+    "yoy": 28.84,
+    "mom": 1.75,
+    "ytd_yoy": 21.17
+   },
+   "2886": {
+    "ym": "2026-10",
+    "name": "兆豐金",
+    "rev": 6147224.0,
+    "yoy": -9.56,
+    "mom": -26.33,
+    "ytd_yoy": 13.94
+   },
+   "2377": {
+    "ym": "2026-10",
+    "name": "微星",
+    "rev": 19460578.0,
+    "yoy": -5.64,
+    "mom": -2.26,
+    "ytd_yoy": -5.51
+   },
+   "2474": {
+    "ym": "2026-10",
+    "name": "可成",
+    "rev": 1265821.0,
+    "yoy": -12.9,
+    "mom": 23.12,
+    "ytd_yoy": -31.37
+   },
+   "2637": {
+    "ym": "2026-10",
+    "name": "慧洋-KY",
+    "rev": 2254891.0,
+    "yoy": 31.25,
+    "mom": 12.07,
+    "ytd_yoy": 33.34
+   },
+   "2492": {
+    "ym": "2026-10",
+    "name": "華新科",
+    "rev": 4470082.0,
+    "yoy": 57.11,
+    "mom": -8.57,
+    "ytd_yoy": 28.67
+   },
+   "1201": {
+    "ym": "2026-10",
+    "name": "味全",
+    "rev": 1881640.0,
+    "yoy": 4.43,
+    "mom": -0.65,
+    "ytd_yoy": -1.65
+   },
+   "2356": {
+    "ym": "2026-10",
+    "name": "英業達",
+    "rev": 79966204.0,
+    "yoy": 46.02,
+    "mom": -18.93,
+    "ytd_yoy": 43.08
+   },
+   "1519": {
+    "ym": "2026-10",
+    "name": "華城",
+    "rev": 1888681.0,
+    "yoy": -15.38,
+    "mom": -6.89,
+    "ytd_yoy": -2.49
+   },
+   "5483": {
+    "ym": "2026-10",
+    "name": "中美晶",
+    "rev": 6812679.0,
+    "yoy": 13.16,
+    "mom": -4.91,
+    "ytd_yoy": 5.38
+   },
+   "6442": {
+    "ym": "2026-10",
+    "name": "光聖",
+    "rev": 1837262.0,
+    "yoy": 82.56,
+    "mom": -10.86,
+    "ytd_yoy": 54.02
+   },
+   "3481": {
+    "ym": "2026-10",
+    "name": "群創",
+    "rev": 18464895.0,
+    "yoy": 1.41,
+    "mom": -7.65,
+    "ytd_yoy": 9.67
+   },
+   "3665": {
+    "ym": "2026-10",
+    "name": "貿聯-KY",
+    "rev": 11846162.0,
+    "yoy": 79.99,
+    "mom": 26.94,
+    "ytd_yoy": 44.44
+   },
+   "3231": {
+    "ym": "2026-10",
+    "name": "緯創",
+    "rev": 402614772.0,
+    "yoy": 117.56,
+    "mom": 5.73,
+    "ytd_yoy": 99.53
+   },
+   "3034": {
+    "ym": "2026-10",
+    "name": "聯詠",
+    "rev": 10052415.0,
+    "yoy": 27.59,
+    "mom": -2.85,
+    "ytd_yoy": 8.29
+   },
+   "2467": {
+    "ym": "2026-10",
+    "name": "志聖",
+    "rev": 1013344.0,
+    "yoy": 80.68,
+    "mom": 7.21,
+    "ytd_yoy": 83.8
+   },
+   "2375": {
+    "ym": "2026-10",
+    "name": "凱美",
+    "rev": 587541.0,
+    "yoy": 45.31,
+    "mom": -15.06,
+    "ytd_yoy": 20.69
+   },
+   "2634": {
+    "ym": "2026-10",
+    "name": "漢翔",
+    "rev": 3377119.0,
+    "yoy": 4.91,
+    "mom": 5.62,
+    "ytd_yoy": 6.95
+   },
+   "2646": {
+    "ym": "2026-10",
+    "name": "星宇航空",
+    "rev": 5895459.0,
+    "yoy": 59.47,
+    "mom": 18.51,
+    "ytd_yoy": 39.39
+   },
+   "2408": {
+    "ym": "2026-10",
+    "name": "南亞科",
+    "rev": 46476051.0,
+    "yoy": 487.73,
+    "mom": 3.07,
+    "ytd_yoy": 602.15
+   },
+   "9904": {
+    "ym": "2026-10",
+    "name": "寶成",
+    "rev": 22214412.0,
+    "yoy": 3.01,
+    "mom": 3.82,
+    "ytd_yoy": -0.15
+   },
+   "1609": {
+    "ym": "2026-10",
+    "name": "大亞",
+    "rev": 3282524.0,
+    "yoy": 14.25,
+    "mom": -8.12,
+    "ytd_yoy": 20.46
+   },
+   "2231": {
+    "ym": "2026-10",
+    "name": "為升",
+    "rev": 227371.0,
+    "yoy": -27.88,
+    "mom": -18.08,
+    "ytd_yoy": -15.84
+   },
+   "4979": {
+    "ym": "2026-10",
+    "name": "華星光",
+    "rev": 558485.0,
+    "yoy": 75.42,
+    "mom": -2.83,
+    "ytd_yoy": 31.61
+   },
+   "8299": {
+    "ym": "2026-10",
+    "name": "群聯",
+    "rev": 31530384.0,
+    "yoy": 346.27,
+    "mom": 2.91,
+    "ytd_yoy": 297.78
+   },
+   "3363": {
+    "ym": "2026-10",
+    "name": "上詮",
+    "rev": 228769.0,
+    "yoy": 70.35,
+    "mom": 2.01,
+    "ytd_yoy": 0.24
+   },
+   "1101": {
+    "ym": "2026-10",
+    "name": "台泥",
+    "rev": 16357176.0,
+    "yoy": 17.83,
+    "mom": 14.21,
+    "ytd_yoy": 4.93
+   },
+   "6443": {
+    "ym": "2026-10",
+    "name": "元晶",
+    "rev": 86145.0,
+    "yoy": -15.37,
+    "mom": -2.58,
+    "ytd_yoy": -36.78
+   },
+   "3037": {
+    "ym": "2026-10",
+    "name": "欣興",
+    "rev": 18986087.0,
+    "yoy": 67.62,
+    "mom": 1.8,
+    "ytd_yoy": 40.88
+   },
+   "1102": {
+    "ym": "2026-10",
+    "name": "亞泥",
+    "rev": 5430557.0,
+    "yoy": -6.9,
+    "mom": -19.18,
+    "ytd_yoy": -5.32
+   },
+   "2882": {
+    "ym": "2026-10",
+    "name": "國泰金",
+    "rev": 22930456.0,
+    "yoy": -61.4,
+    "mom": 12.38,
+    "ytd_yoy": 12.01
+   },
+   "3443": {
+    "ym": "2026-10",
+    "name": "創意",
+    "rev": 8433103.0,
+    "yoy": 126.96,
+    "mom": 18.02,
+    "ytd_yoy": 106.36
+   },
+   "3661": {
+    "ym": "2026-10",
+    "name": "世芯-KY",
+    "rev": 10260317.0,
+    "yoy": 515.81,
+    "mom": 2.82,
+    "ytd_yoy": 72.62
+   },
+   "2542": {
+    "ym": "2026-10",
+    "name": "興富發",
+    "rev": 5277002.0,
+    "yoy": 31.68,
+    "mom": -13.81,
+    "ytd_yoy": 185.48
+   },
+   "2881": {
+    "ym": "2026-10",
+    "name": "富邦金",
+    "rev": 12350757.0,
+    "yoy": -83.38,
+    "mom": -36.56,
+    "ytd_yoy": 21.54
+   },
+   "5347": {
+    "ym": "2026-10",
+    "name": "世界",
+    "rev": 4711355.0,
+    "yoy": 20.53,
+    "mom": -20.2,
+    "ytd_yoy": 18.25
+   },
+   "3583": {
+    "ym": "2026-10",
+    "name": "辛耘",
+    "rev": 1101175.0,
+    "yoy": 25.55,
+    "mom": 5.81,
+    "ytd_yoy": 9.17
+   },
+   "1303": {
+    "ym": "2026-10",
+    "name": "南亞",
+    "rev": 34942477.0,
+    "yoy": 64.6,
+    "mom": 1.51,
+    "ytd_yoy": 30.51
+   },
+   "2609": {
+    "ym": "2026-10",
+    "name": "陽明",
+    "rev": 21044122.0,
+    "yoy": 82.45,
+    "mom": -3.02,
+    "ytd_yoy": 23.2
+   },
+   "1477": {
+    "ym": "2026-10",
+    "name": "聚陽",
+    "rev": 2448949.0,
+    "yoy": 15.05,
+    "mom": -16.44,
+    "ytd_yoy": 1.28
+   },
+   "2327": {
+    "ym": "2026-10",
+    "name": "國巨*",
+    "rev": 17597421.0,
+    "yoy": 55.01,
+    "mom": 3.1,
+    "ytd_yoy": 38.26
+   },
+   "1608": {
+    "ym": "2026-10",
+    "name": "華榮",
+    "rev": 1396705.0,
+    "yoy": 62.71,
+    "mom": 26.28,
+    "ytd_yoy": 23.07
+   },
    "1210": {
     "ym": "2026-10",
     "name": "大成",
@@ -12050,6 +11628,334 @@
     "yoy": 14.58,
     "mom": -2.2,
     "ytd_yoy": 10.03
+   },
+   "3653": {
+    "ym": "2026-10",
+    "name": "健策",
+    "rev": 3073255.0,
+    "yoy": 80.68,
+    "mom": 0.62,
+    "ytd_yoy": 50.54
+   },
+   "2049": {
+    "ym": "2026-10",
+    "name": "上銀",
+    "rev": 2850292.0,
+    "yoy": 35.66,
+    "mom": 4.79,
+    "ytd_yoy": 25.11
+   },
+   "2027": {
+    "ym": "2026-10",
+    "name": "大成鋼",
+    "rev": 13310766.0,
+    "yoy": 44.8,
+    "mom": 7.37,
+    "ytd_yoy": 36.04
+   },
+   "2303": {
+    "ym": "2026-10",
+    "name": "聯電",
+    "rev": 25197532.0,
+    "yoy": 18.33,
+    "mom": -0.6,
+    "ytd_yoy": 16.33
+   },
+   "1513": {
+    "ym": "2026-10",
+    "name": "中興電",
+    "rev": 2621659.0,
+    "yoy": 18.21,
+    "mom": 8.47,
+    "ytd_yoy": 6.27
+   },
+   "3081": {
+    "ym": "2026-10",
+    "name": "聯亞",
+    "rev": 570114.0,
+    "yoy": 182.96,
+    "mom": 5.48,
+    "ytd_yoy": 141.67
+   },
+   "2409": {
+    "ym": "2026-10",
+    "name": "友達",
+    "rev": 20778949.0,
+    "yoy": -0.65,
+    "mom": -11.22,
+    "ytd_yoy": -1.97
+   },
+   "2605": {
+    "ym": "2026-10",
+    "name": "新興",
+    "rev": 788176.0,
+    "yoy": 91.69,
+    "mom": 32.77,
+    "ytd_yoy": 48.19
+   },
+   "3008": {
+    "ym": "2026-10",
+    "name": "大立光",
+    "rev": 5845633.0,
+    "yoy": -7.05,
+    "mom": 1.15,
+    "ytd_yoy": 0.97
+   },
+   "2324": {
+    "ym": "2026-10",
+    "name": "仁寶",
+    "rev": 87151423.0,
+    "yoy": 40.75,
+    "mom": -7.71,
+    "ytd_yoy": 22.42
+   },
+   "6187": {
+    "ym": "2026-10",
+    "name": "萬潤",
+    "rev": 978004.0,
+    "yoy": 217.75,
+    "mom": -15.71,
+    "ytd_yoy": 68.56
+   },
+   "3711": {
+    "ym": "2026-10",
+    "name": "日月光投控",
+    "rev": 88615136.0,
+    "yoy": 47.13,
+    "mom": 0.55,
+    "ytd_yoy": 32.18
+   },
+   "1760": {
+    "ym": "2026-10",
+    "name": "寶齡富錦",
+    "rev": 156204.0,
+    "yoy": 16.74,
+    "mom": 13.85,
+    "ytd_yoy": 1.69
+   },
+   "6412": {
+    "ym": "2026-10",
+    "name": "群電",
+    "rev": 1922596.0,
+    "yoy": -22.7,
+    "mom": -20.34,
+    "ytd_yoy": -12.14
+   },
+   "6446": {
+    "ym": "2026-10",
+    "name": "藥華藥",
+    "rev": 2836628.0,
+    "yoy": 102.02,
+    "mom": 7.64,
+    "ytd_yoy": 85.67
+   },
+   "1326": {
+    "ym": "2026-10",
+    "name": "台化",
+    "rev": 35831843.0,
+    "yoy": 61.79,
+    "mom": 7.28,
+    "ytd_yoy": 22.84
+   },
+   "2382": {
+    "ym": "2026-10",
+    "name": "廣達",
+    "rev": 353250414.0,
+    "yoy": 103.96,
+    "mom": 8.59,
+    "ytd_yoy": 99.89
+   },
+   "2313": {
+    "ym": "2026-10",
+    "name": "華通",
+    "rev": 8782936.0,
+    "yoy": 24.74,
+    "mom": 1.92,
+    "ytd_yoy": 14.33
+   },
+   "2615": {
+    "ym": "2026-10",
+    "name": "萬海",
+    "rev": 23441009.0,
+    "yoy": 124.36,
+    "mom": 7.65,
+    "ytd_yoy": 35.92
+   },
+   "4938": {
+    "ym": "2026-10",
+    "name": "和碩",
+    "rev": 188075425.0,
+    "yoy": 59.62,
+    "mom": -12.42,
+    "ytd_yoy": 19.69
+   },
+   "2610": {
+    "ym": "2026-10",
+    "name": "華航",
+    "rev": 22156285.0,
+    "yoy": 22.36,
+    "mom": 5.84,
+    "ytd_yoy": 20.25
+   },
+   "2002": {
+    "ym": "2026-10",
+    "name": "中鋼",
+    "rev": 32039940.0,
+    "yoy": 30.98,
+    "mom": 3.35,
+    "ytd_yoy": 8.44
+   },
+   "2421": {
+    "ym": "2026-10",
+    "name": "建準",
+    "rev": 1981738.0,
+    "yoy": 24.36,
+    "mom": -3.28,
+    "ytd_yoy": 20.9
+   },
+   "2454": {
+    "ym": "2026-10",
+    "name": "聯發科",
+    "rev": 55025656.0,
+    "yoy": 5.77,
+    "mom": -0.67,
+    "ytd_yoy": 5.35
+   },
+   "2317": {
+    "ym": "2026-10",
+    "name": "鴻海",
+    "rev": 1305319612.0,
+    "yoy": 45.73,
+    "mom": 12.66,
+    "ytd_yoy": 40.4
+   },
+   "2379": {
+    "ym": "2026-10",
+    "name": "瑞昱",
+    "rev": 11973494.0,
+    "yoy": 32.11,
+    "mom": -3.26,
+    "ytd_yoy": 17.24
+   },
+   "2337": {
+    "ym": "2026-10",
+    "name": "旺宏",
+    "rev": 8413362.0,
+    "yoy": 217.19,
+    "mom": 0.55,
+    "ytd_yoy": 161.49
+   },
+   "3324": {
+    "ym": "2026-10",
+    "name": "雙鴻",
+    "rev": 3372007.0,
+    "yoy": 44.75,
+    "mom": 16.92,
+    "ytd_yoy": 68.82
+   },
+   "2603": {
+    "ym": "2026-10",
+    "name": "長榮",
+    "rev": 53603471.0,
+    "yoy": 96.13,
+    "mom": 7.83,
+    "ytd_yoy": 22.25
+   },
+   "2344": {
+    "ym": "2026-10",
+    "name": "華邦電",
+    "rev": 29360613.0,
+    "yoy": 256.96,
+    "mom": 3.94,
+    "ytd_yoy": 195.45
+   },
+   "2618": {
+    "ym": "2026-10",
+    "name": "長榮航",
+    "rev": 23181616.0,
+    "yoy": 22.63,
+    "mom": 11.72,
+    "ytd_yoy": 19.81
+   },
+   "1301": {
+    "ym": "2026-10",
+    "name": "台塑",
+    "rev": 15583812.0,
+    "yoy": 16.21,
+    "mom": 3.77,
+    "ytd_yoy": 0.95
+   },
+   "3026": {
+    "ym": "2026-10",
+    "name": "禾伸堂",
+    "rev": 1431792.0,
+    "yoy": 33.35,
+    "mom": -10.39,
+    "ytd_yoy": 22.41
+   },
+   "2891": {
+    "ym": "2026-10",
+    "name": "中信金",
+    "rev": 17632633.0,
+    "yoy": -35.41,
+    "mom": -17.34,
+    "ytd_yoy": 21.81
+   },
+   "2383": {
+    "ym": "2026-10",
+    "name": "台光電",
+    "rev": 24472758.0,
+    "yoy": 203.08,
+    "mom": 13.66,
+    "ytd_yoy": 114.06
+   },
+   "2368": {
+    "ym": "2026-10",
+    "name": "金像電",
+    "rev": 9912991.0,
+    "yoy": 76.18,
+    "mom": 6.36,
+    "ytd_yoy": 69.88
+   },
+   "2031": {
+    "ym": "2026-10",
+    "name": "新光鋼",
+    "rev": 1773745.0,
+    "yoy": 56.19,
+    "mom": -1.66,
+    "ytd_yoy": 10.97
+   },
+   "6505": {
+    "ym": "2026-10",
+    "name": "台塑化",
+    "rev": 77551120.0,
+    "yoy": 76.0,
+    "mom": -10.79,
+    "ytd_yoy": 26.55
+   },
+   "1216": {
+    "ym": "2026-10",
+    "name": "統一",
+    "rev": 57098980.0,
+    "yoy": 5.3,
+    "mom": -7.61,
+    "ytd_yoy": 4.35
+   },
+   "3189": {
+    "ym": "2026-10",
+    "name": "景碩",
+    "rev": 5367564.0,
+    "yoy": 49.05,
+    "mom": 3.6,
+    "ytd_yoy": 35.37
+   },
+   "6472": {
+    "ym": "2026-10",
+    "name": "保瑞",
+    "rev": 1989583.0,
+    "yoy": 15.91,
+    "mom": -14.43,
+    "ytd_yoy": 10.11
    },
    "4743": {
     "ym": "2026-10",
@@ -12059,6 +11965,62 @@
     "mom": 97.19,
     "ytd_yoy": 19.5
    },
+   "2912": {
+    "ym": "2026-10",
+    "name": "統一超",
+    "rev": 32077514.0,
+    "yoy": 7.26,
+    "mom": 2.0,
+    "ytd_yoy": 5.88
+   },
+   "6770": {
+    "ym": "2026-10",
+    "name": "力積電",
+    "rev": 8027766.0,
+    "yoy": 94.19,
+    "mom": 4.73,
+    "ytd_yoy": 56.98
+   },
+   "3260": {
+    "ym": "2026-10",
+    "name": "威剛",
+    "rev": 17063103.0,
+    "yoy": 282.34,
+    "mom": 8.48,
+    "ytd_yoy": 222.73
+   },
+   "1514": {
+    "ym": "2026-10",
+    "name": "亞力",
+    "rev": 933997.0,
+    "yoy": 9.35,
+    "mom": -4.79,
+    "ytd_yoy": 8.35
+   },
+   "1605": {
+    "ym": "2026-10",
+    "name": "華新",
+    "rev": 16092902.0,
+    "yoy": 18.46,
+    "mom": 1.27,
+    "ytd_yoy": 4.73
+   },
+   "1536": {
+    "ym": "2026-10",
+    "name": "和大",
+    "rev": 491011.0,
+    "yoy": 18.52,
+    "mom": 46.76,
+    "ytd_yoy": 2.7
+   },
+   "6669": {
+    "ym": "2026-10",
+    "name": "緯穎",
+    "rev": 165131828.0,
+    "yoy": 80.94,
+    "mom": -4.34,
+    "ytd_yoy": 54.03
+   },
    "9910": {
     "ym": "2026-10",
     "name": "豐泰",
@@ -12066,6 +12028,54 @@
     "yoy": 4.42,
     "mom": 11.85,
     "ytd_yoy": -2.39
+   },
+   "2330": {
+    "ym": "2026-10",
+    "name": "台積電",
+    "rev": 586890319.0,
+    "yoy": 59.71,
+    "mom": 14.66,
+    "ytd_yoy": 43.29
+   },
+   "3131": {
+    "ym": "2026-10",
+    "name": "弘塑",
+    "rev": 752995.0,
+    "yoy": 30.54,
+    "mom": 0.79,
+    "ytd_yoy": 27.44
+   },
+   "6116": {
+    "ym": "2026-10",
+    "name": "彩晶",
+    "rev": 748926.0,
+    "yoy": -15.59,
+    "mom": -0.98,
+    "ytd_yoy": -1.62
+   },
+   "1533": {
+    "ym": "2026-10",
+    "name": "車王電",
+    "rev": 270003.0,
+    "yoy": -28.79,
+    "mom": -9.42,
+    "ytd_yoy": 29.41
+   },
+   "1476": {
+    "ym": "2026-10",
+    "name": "儒鴻",
+    "rev": 3400269.0,
+    "yoy": 10.68,
+    "mom": -3.08,
+    "ytd_yoy": 5.92
+   },
+   "2606": {
+    "ym": "2026-10",
+    "name": "裕民",
+    "rev": 2176702.0,
+    "yoy": 56.87,
+    "mom": 21.02,
+    "ytd_yoy": 28.5
    }
   },
   "revenue_history": {
